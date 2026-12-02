@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.output/
+dist/
+.tanstack/
+.nitro/
+.vite/
+coverage/
+*.log
+src/routeTree.gen.ts

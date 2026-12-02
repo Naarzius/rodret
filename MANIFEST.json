@@ -1,0 +1,2762 @@
+[
+  {
+    "path": ".env.example",
+    "sha256": "ad3a5bb0a92a6be83131a77a20a26f5b6886a29b71f05de028a0b89288f48b43"
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "1b13466dc3ff9d81620b9426541ddaa78dd971ed872afff92767e526e131b019"
+  },
+  {
+    "path": "EXPORT-CHECKS.md",
+    "sha256": "a4b0a86e1e7c0dfc438bd400576ae4772789904c95b42a91367d7115df120d39"
+  },
+  {
+    "path": "README.md",
+    "sha256": "36f0e04703a72c3efbcca6d343d06d85e240ea9874fbf7bbfc39f1f392820eac"
+  },
+  {
+    "path": "bun.lock",
+    "sha256": "a1d5239c2a78d311241ace525a6e71f5933afc7271b315e8f320411c2581a226"
+  },
+  {
+    "path": "bunfig.toml",
+    "sha256": "2606e248dd6fc7c17f87a50f5e2c55120560ca858cd0007c0419704296f25f5a"
+  },
+  {
+    "path": "components.json",
+    "sha256": "37c484818824d2521eee3367e7aa2c2abbd19635d8103d19734b6e24603d0292"
+  },
+  {
+    "path": "db/seed.sql",
+    "sha256": "107b34f99b93869b3a8642f980d5c9f7b1b88e037229e1e70a85e1336f233f2f"
+  },
+  {
+    "path": "drizzle/migrations/0000_schema.sql",
+    "sha256": "085c62b750276f45929e90e404a3430ee5302697777687fc7b36f300da67305a"
+  },
+  {
+    "path": "drizzle/migrations/0001_schema.sql",
+    "sha256": "5051a198ccd278b3f272a329f86e6f1132a9f07e4181f54b43f6ec3d55e3630d"
+  },
+  {
+    "path": "drizzle/migrations/0002_schema.sql",
+    "sha256": "80387ed2c27cde70319bacdc69dd4daf5a2697bac0d560176cfc64091b8903b3"
+  },
+  {
+    "path": "drizzle/migrations/0003_schema.sql",
+    "sha256": "78e7de945e782fccba01564597f3b099ae9133bb100ef66a7e890068a745937d"
+  },
+  {
+    "path": "drizzle/migrations/0004_schema.sql",
+    "sha256": "4885ca4a582040249b6e456fbaaa8e55d94bdaa90c8209a11a40f4f6f09279aa"
+  },
+  {
+    "path": "drizzle/migrations/0005_schema.sql",
+    "sha256": "5afa0817699245c3f0fde10334d67c9261d3a7d8fcf45154d73f64992b234b2f"
+  },
+  {
+    "path": "drizzle/migrations/0006_schema.sql",
+    "sha256": "10e6738109c550fc5aa6f311bd33cecfd4ea8f6e33cd2ddd11090af8c74adb20"
+  },
+  {
+    "path": "drizzle/migrations/0007_schema.sql",
+    "sha256": "d8851c6ab4c5314e2f1964dbb76f34fe8c1b7b802c7cb1f7663ebfa00c1e6f39"
+  },
+  {
+    "path": "drizzle/migrations/0008_schema.sql",
+    "sha256": "3478dba1ba4b42beda5d976aefc0423c886306210b8eb6841360a6eba586d3e9"
+  },
+  {
+    "path": "drizzle/migrations/0009_schema.sql",
+    "sha256": "edb13a6aa1d8f9486a079e9478111cd3939a85449d02661c8ec9b26e03f9dc37"
+  },
+  {
+    "path": "drizzle/migrations/0010_schema.sql",
+    "sha256": "24e386fa4c0766e93ab49b3bc50f12bb7e64a378c897aea0655c7fec81c6d341"
+  },
+  {
+    "path": "drizzle/migrations/0011_schema.sql",
+    "sha256": "58cfd4226ee8416e74688620f88def5db61ed9b866408800cbe39ed3f0a54602"
+  },
+  {
+    "path": "drizzle/migrations/0012_schema.sql",
+    "sha256": "aac22703718e905e380cde28872ca4741cf2cd064c069f3b6db984e0bace9418"
+  },
+  {
+    "path": "drizzle/migrations/0013_schema.sql",
+    "sha256": "3bb050affe734ba8b26ec7713c3b8085da9cf5fbb13589fa6a7d38e2f3966424"
+  },
+  {
+    "path": "drizzle/migrations/0014_schema.sql",
+    "sha256": "100584c767e32b826cd83d8e8550e0e9d6845f7c15efed93e72c7b30692dffa9"
+  },
+  {
+    "path": "drizzle/migrations/0015_schema.sql",
+    "sha256": "29997d53c978d20b5f24ad459985562ef6a8df31ebc4835c643496f315846058"
+  },
+  {
+    "path": "drizzle/migrations/0016_schema.sql",
+    "sha256": "1cd942b61531611b706683db03f97fd7971e2faeef2050e43b420e02a5ce30b4"
+  },
+  {
+    "path": "drizzle/migrations/0017_schema.sql",
+    "sha256": "ffe10470e3f6372d262ad6f9f65192ed8fa67057b0c6d2a8be4dc42fe2ba2fb1"
+  },
+  {
+    "path": "drizzle/migrations/0018_schema.sql",
+    "sha256": "a2dc25fd37550034520d6d56954e4bb6194736136d9a5439516604b0319afc56"
+  },
+  {
+    "path": "drizzle/migrations/0019_schema.sql",
+    "sha256": "5c62800bdf91fd7ffa975cb9ab5c38d720f8f5555531ba8e68c5a6e81975fa59"
+  },
+  {
+    "path": "drizzle/migrations/0020_schema.sql",
+    "sha256": "e6225a772e25d8cea7596f8c248579867351c9e75417cd2aa372e8ec2e25f799"
+  },
+  {
+    "path": "drizzle/migrations/0021_schema.sql",
+    "sha256": "3d26eb541caffbb5d2e63645956e5f9cb5db41c97fc89f171e45dc4e5fd22372"
+  },
+  {
+    "path": "drizzle/migrations/0022_schema.sql",
+    "sha256": "6f71d5e1eccaddbebd1d51b02a62c2b94e2e828d2e98fbfd00f147afcd5491e6"
+  },
+  {
+    "path": "drizzle/migrations/0023_schema.sql",
+    "sha256": "8c934522751b5143c841b72b2cfed7d27ab8c8c20ba63ad9fb8f3e604a9dac2c"
+  },
+  {
+    "path": "drizzle/migrations/0024_schema.sql",
+    "sha256": "f70908086381a5b377239c253720bcc2a31040fcd577a3dd5d2afcf9f6524a93"
+  },
+  {
+    "path": "drizzle/migrations/0025_schema.sql",
+    "sha256": "378d48a912c7c98cfcd4846a1bacdd4ff735b774d754eba0bf375c7a8d40cfda"
+  },
+  {
+    "path": "drizzle/migrations/0026_schema.sql",
+    "sha256": "63d8f38cfd637fa6c8705adc7c839a61854251a315cbf623866039c57ddecb4f"
+  },
+  {
+    "path": "drizzle/migrations/0027_schema.sql",
+    "sha256": "01e1bf6d662e3adacc8f13631d971d4ef2cef73eb294e06b3090333d840f7e4a"
+  },
+  {
+    "path": "drizzle/migrations/0028_schema.sql",
+    "sha256": "3a90a22c3b55ae442eb97284ab7d064065fda73b16326599fc2bdc9d999be68f"
+  },
+  {
+    "path": "drizzle/migrations/0029_schema.sql",
+    "sha256": "7f8f0b3b44d5630aa63389b653e3a5dd2654306fa17721c8ca7eb0e425a9f60f"
+  },
+  {
+    "path": "drizzle/migrations/0030_schema.sql",
+    "sha256": "7698c81a0bd489f85854178bb8d9ac275cdefd888237dbadb82c6b807673772d"
+  },
+  {
+    "path": "drizzle/migrations/0031_schema.sql",
+    "sha256": "405d662081eddcb4fd1cea779434a84199cdabc50ffed50985232f02dffb7461"
+  },
+  {
+    "path": "drizzle/migrations/0032_schema.sql",
+    "sha256": "eb3ade6d8e07b488227db114e160930203127e4073387ff90fb0365212d305ae"
+  },
+  {
+    "path": "drizzle/migrations/0033_schema.sql",
+    "sha256": "08807631021e2ff5ae30aaee0794ef66087bc1f1c7bcaea983406280bc850be1"
+  },
+  {
+    "path": "drizzle/migrations/0034_schema.sql",
+    "sha256": "588f04cd60e409690a4ffee5c2dc3b0cd02526595d7e89e130df1cd3382f5fc6"
+  },
+  {
+    "path": "drizzle/migrations/0035_schema.sql",
+    "sha256": "b345bfa8999b0b967f7706cf433281066e14f5c1f8d79de436367b8147d324c2"
+  },
+  {
+    "path": "drizzle/migrations/0036_schema.sql",
+    "sha256": "7014e153624eeb39dbbad5ac88860aff977d16069a4eca3a3fa3de5a9ba7d16f"
+  },
+  {
+    "path": "drizzle/migrations/0037_schema.sql",
+    "sha256": "16e3b8f6f04d551520f924885751c3470f530ba87cc659050243affe68941d6f"
+  },
+  {
+    "path": "drizzle/migrations/0038_schema.sql",
+    "sha256": "fdf6244b0072327eee6867b3d35932f9de472b487516a92fde3763e200a036fa"
+  },
+  {
+    "path": "drizzle/migrations/0039_schema.sql",
+    "sha256": "3c6e1192facfdecfedd6c8438e66eab36c7362e04070a785da7a87c0b971784c"
+  },
+  {
+    "path": "drizzle/migrations/0040_schema.sql",
+    "sha256": "a7642b39af6b2d4cad591a8cfeb617d84f59b25ae617972cf67cd52a613c7a59"
+  },
+  {
+    "path": "drizzle/migrations/0041_schema.sql",
+    "sha256": "13bb6b1b0876323a602270ab6d7650a2a63caeec4c2910c97231955b6751a0e4"
+  },
+  {
+    "path": "drizzle/migrations/0042_schema.sql",
+    "sha256": "3b646cf4a0486c2b0a5d7f16eea8f18f1636194288a1d0c6a9c07acd17c46352"
+  },
+  {
+    "path": "drizzle/migrations/0043_schema.sql",
+    "sha256": "ad940f45ded03dd8139580c5d1db0b12c8ad8dfa0c9d5872b7fea77da15107a6"
+  },
+  {
+    "path": "drizzle/migrations/0044_schema.sql",
+    "sha256": "61eae880acdf249a6fe8fe6679b83c4d7223c1b52609ab7293c60eb9ee455113"
+  },
+  {
+    "path": "drizzle/migrations/0045_schema.sql",
+    "sha256": "f81bb76a7646d015fb0a44c370f0ee30a3022b700ab36f211762efe793275a1f"
+  },
+  {
+    "path": "drizzle/migrations/0046_schema.sql",
+    "sha256": "ebcdab3e043f8a56cd541598e86ec083ec904a4cf95c17e3717f77d131bb4ed7"
+  },
+  {
+    "path": "drizzle/migrations/0047_schema.sql",
+    "sha256": "d43f9683badc6f99d62f4f840a11b9c7ee66c67c10cb34e3bfd952b26ab3d9b6"
+  },
+  {
+    "path": "drizzle/migrations/0048_schema.sql",
+    "sha256": "994e9a53e5213aa0de80725f6a3ba86051007dec1c36d75d028496df3e41425e"
+  },
+  {
+    "path": "drizzle/migrations/0049_schema.sql",
+    "sha256": "a6c3f106c52569b6a0e7ff134e410bbab3c7a580358188d294f64dc03d7b5e89"
+  },
+  {
+    "path": "drizzle/migrations/0050_schema.sql",
+    "sha256": "e219a0f573db80b6e668023b6e6c94a30130d9072a82d082fcea44246bd46130"
+  },
+  {
+    "path": "drizzle/migrations/0051_schema.sql",
+    "sha256": "5a5f3dbd835996a251d1356afc664825cfa0370ddcf0368ed3c1488a236151db"
+  },
+  {
+    "path": "drizzle/migrations/0052_schema.sql",
+    "sha256": "613952d821ecc42d68a543b929a7a5b4870cd89ff315d2a925b7f68d950f1026"
+  },
+  {
+    "path": "drizzle/migrations/0053_schema.sql",
+    "sha256": "d4a053d9f37077c419515a0245851b57f7e32a508fa670d24f9c6631cd9ae877"
+  },
+  {
+    "path": "drizzle/migrations/0054_schema.sql",
+    "sha256": "c76a257fe1e6628d061f20cb95dc68c738e4e4a1bb55656bb2c178a00cab48c3"
+  },
+  {
+    "path": "drizzle/migrations/0055_schema.sql",
+    "sha256": "fd0a5be633feec4fbb5112586517d0442fe68cb2bc90788e83f69fd835165a5b"
+  },
+  {
+    "path": "drizzle/migrations/0056_schema.sql",
+    "sha256": "2b66bb85461f61eaf9122d76b4f6fd5c48d625baa3d43842ae19f62f41063940"
+  },
+  {
+    "path": "drizzle/migrations/0057_schema.sql",
+    "sha256": "02e3daa9733ee10d7e692cc626adcd01ea4f2c8c8f07ec3a79efa437324d2c42"
+  },
+  {
+    "path": "drizzle/migrations/0058_schema.sql",
+    "sha256": "085a0554a1e83b423ffdb2efc6bfd50094836232dc42d1006599898e9eea1682"
+  },
+  {
+    "path": "drizzle/migrations/0059_schema.sql",
+    "sha256": "3c13263829f3c59cb492d7de6ba946a2504228e4ac03917c373c13afdc8a1af5"
+  },
+  {
+    "path": "drizzle/migrations/0060_schema.sql",
+    "sha256": "143ca78252584fc8376bcdea86be4c89bfb54c5b980729aaa954a5af014a713e"
+  },
+  {
+    "path": "drizzle/migrations/0061_schema.sql",
+    "sha256": "de8b7db7ca53d5d2d77b3576db7fa2d5fec78e8dfc50c721be8dbc8566e66ea5"
+  },
+  {
+    "path": "drizzle/migrations/0062_schema.sql",
+    "sha256": "4eb15a6e78e94c174e168c8e669985aaca8c2b019139c0eacb14ce5a9d601f42"
+  },
+  {
+    "path": "drizzle/migrations/0063_schema.sql",
+    "sha256": "7d14bb844bb2b598b5e34dbb22ecbb2493ab20c4552db2f94c57c1ee3398bd7b"
+  },
+  {
+    "path": "drizzle/migrations/0064_schema.sql",
+    "sha256": "51f01e96b6b5f183bd7f4f4c8498c256fcf0a478b512b2b7f8cd3bd6bc187970"
+  },
+  {
+    "path": "drizzle/migrations/0065_schema.sql",
+    "sha256": "cf477b8e00883c9d1ac066f1f12c4411ce86b5a4d859581fc5115bb33288b485"
+  },
+  {
+    "path": "drizzle/migrations/0066_schema.sql",
+    "sha256": "897a088a9d99af1c9909eeade0aeb756e6670c75c62603fa86aeec24bd6ebab3"
+  },
+  {
+    "path": "drizzle/migrations/0067_schema.sql",
+    "sha256": "485394e9022e70ccb51aaa00540d02e8b9ab90aba21d48880247afe74dd5e741"
+  },
+  {
+    "path": "drizzle/migrations/0068_schema.sql",
+    "sha256": "60d76be0cf668cb770296b7e0a2e44a5da7b3292f1cf862b4db34757db2abca6"
+  },
+  {
+    "path": "drizzle/migrations/0069_schema.sql",
+    "sha256": "6994ebc185a52a0ffec65e4469eaab4781fc02114b6d80fec9b07636efbb617a"
+  },
+  {
+    "path": "drizzle/migrations/0070_schema.sql",
+    "sha256": "e4649e412539536fc1511d5832c4a019638aea539067d79f28c1c3e880b0ca14"
+  },
+  {
+    "path": "drizzle/migrations/0071_schema.sql",
+    "sha256": "60c841402aa462a5dd155875c74e98a7f713d71ae3ee5821ad6bf96babae6b52"
+  },
+  {
+    "path": "drizzle/migrations/0072_schema.sql",
+    "sha256": "cf4b1c2d7e55cb2b7dcbe4746ed1388b5a99f3872bff72dd3ad58c278f24e474"
+  },
+  {
+    "path": "drizzle/migrations/0073_schema.sql",
+    "sha256": "940107baf2b32afb34914aa7cb12d19ab7da55ba76eff41dfc66ca6404b47741"
+  },
+  {
+    "path": "drizzle/migrations/0074_schema.sql",
+    "sha256": "535e295c311b18436edcd0cf020fcecd75deda9d14da9b88fb2d9738fed53c02"
+  },
+  {
+    "path": "drizzle/migrations/0075_schema.sql",
+    "sha256": "4b5476f1fcfbb10fc1344db8c83c94b97d247bff7695d0455642019ec6786820"
+  },
+  {
+    "path": "drizzle/migrations/0076_schema.sql",
+    "sha256": "274a7391e95a2a6a429f2531da0d4ebc94b8873ccbe1e5decbe8781d919bffef"
+  },
+  {
+    "path": "drizzle/migrations/0077_schema.sql",
+    "sha256": "6cd0e27fc06827306fc83a5e30306f98661ea1e044eec53fee9e050d24133acc"
+  },
+  {
+    "path": "drizzle/migrations/0078_schema.sql",
+    "sha256": "d2827ebd15bbf23ee926c7e39736add9d1855d66e7ad7c13aa63e48d1adedb7d"
+  },
+  {
+    "path": "drizzle/migrations/0079_schema.sql",
+    "sha256": "258faffbe129449569465434eefb94649518dabd29b1e8e7991cef2958dd7783"
+  },
+  {
+    "path": "drizzle/migrations/0080_schema.sql",
+    "sha256": "2de4a22d3c32c2a8b0c37de323a03f005ee5312a9d82d4de3d9d95b6e0c8a816"
+  },
+  {
+    "path": "drizzle/migrations/0081_schema.sql",
+    "sha256": "f99e504a0edb83e153613c7acfc7bc06f6910e74d85e5a165b9e7fbe8349f142"
+  },
+  {
+    "path": "drizzle/migrations/0082_schema.sql",
+    "sha256": "d533d0e8a74a0c27b28007fb84ace32161cd3dea4bec5e72c714cc914bfccfef"
+  },
+  {
+    "path": "drizzle/migrations/0083_schema.sql",
+    "sha256": "df4cac5fdeae537ffbf0ea6dcce64f7011dacdd4889a42b11d3e3a98bddcaa00"
+  },
+  {
+    "path": "drizzle/migrations/0084_schema.sql",
+    "sha256": "9a4428978b9f2cbd6dc607732736d6fee489ab21f4930ae9ccfb579284534f7b"
+  },
+  {
+    "path": "drizzle/migrations/0085_schema.sql",
+    "sha256": "7a08acb81b40758154b08957e7f64dcf6179d7f8edc6c69cdf169d2622e24816"
+  },
+  {
+    "path": "drizzle/migrations/0086_schema.sql",
+    "sha256": "0df932dd73d3e2ae4c5029161cffd1730e4cb3c1dc9fa9295078c4081c2aa6d3"
+  },
+  {
+    "path": "drizzle/migrations/0087_schema.sql",
+    "sha256": "d6ced7666a7ca4a9052caaa5e33314f45423a2a829e2c8a1fac0362cc6abedf7"
+  },
+  {
+    "path": "drizzle/migrations/0088_schema.sql",
+    "sha256": "e8535e3c74d2e9fa1ea6833cf01e5de342349b29f989f996b1831519df65f95d"
+  },
+  {
+    "path": "drizzle/migrations/0089_schema.sql",
+    "sha256": "5653a6d727c0c4b310fed72bc9c3c68a45310e16227c3d76183572374839e999"
+  },
+  {
+    "path": "drizzle/migrations/0090_schema.sql",
+    "sha256": "909cc348f770b1c0af86587239b34db394302ec4ba2a4722b119460a4a809248"
+  },
+  {
+    "path": "drizzle/migrations/0091_schema.sql",
+    "sha256": "1b0c6429187a07659604a1fe7ef2a8eab04739a64dc01b93e1be7781ae54b45c"
+  },
+  {
+    "path": "drizzle/migrations/0092_schema.sql",
+    "sha256": "113a1353acc2a8c3fcbdc401330772e687894eadd94a2ea2941dea754091b528"
+  },
+  {
+    "path": "drizzle/migrations/0093_schema.sql",
+    "sha256": "eaf5daf8aee4b177cd92b62f0687fab3a367c059b81f88c78139631094a2b7c9"
+  },
+  {
+    "path": "drizzle/migrations/0094_schema.sql",
+    "sha256": "32380027a6a8b6e086dbefd9c565856dd8ae68e09e4c43f954eac313ef839f02"
+  },
+  {
+    "path": "drizzle/migrations/0095_schema.sql",
+    "sha256": "9d57190c77eebb57c2604cffaec196ff751ea301fe528d4ef622c07efb58a3b8"
+  },
+  {
+    "path": "drizzle/migrations/0096_schema.sql",
+    "sha256": "4f89d9c051f3183822815f38cbcc56eb9340e4e6def055ed3ebf8e715e2b53fb"
+  },
+  {
+    "path": "drizzle/migrations/0097_schema.sql",
+    "sha256": "ed0771073ae942da808e703af4f49210f68f17e0251b259a5df5e9401c033250"
+  },
+  {
+    "path": "drizzle/migrations/0098_schema.sql",
+    "sha256": "c8b598eaffe6b823e050ab760d285fd8fabdad2bae09668106e03acea502e614"
+  },
+  {
+    "path": "drizzle/migrations/0099_schema.sql",
+    "sha256": "84c92aabf504be1f6b9e8ba288292f662f0a2ec6fb09947ecf4aadab9b68dcd5"
+  },
+  {
+    "path": "drizzle/migrations/0100_schema.sql",
+    "sha256": "a4e35e079a8b2187d5f00dca862d675a3ec422470044dd9b6a2a01048b65347f"
+  },
+  {
+    "path": "drizzle/migrations/0101_schema.sql",
+    "sha256": "fb9ce9e5684621e8bddd11e4296a688d86f5a9ea8810cd4805d244e3f740cb6f"
+  },
+  {
+    "path": "drizzle/migrations/0102_schema.sql",
+    "sha256": "9a8592b310b0625540d462aa809ba21c6d66f597e447b18997dfd0395bd8fbd9"
+  },
+  {
+    "path": "drizzle/migrations/0103_schema.sql",
+    "sha256": "1c095712bbfeecc0527e21cf84e4312fc97606d47c71ee8eea3bb85c39381e92"
+  },
+  {
+    "path": "drizzle/migrations/0104_schema.sql",
+    "sha256": "dac031de7b297569cfade688992a4e40de150d370de1b8a3112b71cbd7846e7e"
+  },
+  {
+    "path": "drizzle/migrations/0105_schema.sql",
+    "sha256": "5baf669a936323b446652abba906aa83d39c9d276d2126f95d4ddb4ba5a5b50a"
+  },
+  {
+    "path": "drizzle/migrations/0106_schema.sql",
+    "sha256": "bd76a6458893e7e8fb01536349e64868fdbe76d965dc218cfbba759fce6eead4"
+  },
+  {
+    "path": "drizzle/migrations/0107_schema.sql",
+    "sha256": "f4752eeee3d8b00ad1848a73d88dc277f988efaa1862967fef3d8dcc6bec0bad"
+  },
+  {
+    "path": "drizzle/migrations/0108_schema.sql",
+    "sha256": "63e052b8659ca0efebe10da75d5dd98d933a91b316ecd5cdc172a2d862754368"
+  },
+  {
+    "path": "eslint.config.js",
+    "sha256": "3266245a1ff610a0b37dbb8b8c77b93a125e0d8758b9838cfd04b2e0a1397d56"
+  },
+  {
+    "path": "package.json",
+    "sha256": "e91801badaea9385b16096cf5f58dec447fab4a2afb81676841c69bda1550d1e"
+  },
+  {
+    "path": "public/favicon.png",
+    "sha256": "f153d5f46853e3930d91c840eb69ff7064d4ccbb7cbb79877dc89f6093bbff79"
+  },
+  {
+    "path": "public/fonts/DejaVuSans-Bold.ttf",
+    "sha256": "7c7aef63328a765586cda41bf9d2c227ff1ad82816326dae4d7fe2fd1b7f613a"
+  },
+  {
+    "path": "public/fonts/DejaVuSans.ttf",
+    "sha256": "58568c88a01b80dfc056daca3eeafd434a0380df1a48dda53f0de0d716109bbd"
+  },
+  {
+    "path": "public/fonts/DejaVuSerif-Bold.ttf",
+    "sha256": "844fd36f74ce71aed7c396bc36f39e7307977799e7465f420f2f312b3aaca886"
+  },
+  {
+    "path": "public/fonts/DejaVuSerif-Italic.ttf",
+    "sha256": "44e60e8cf30e41e6d790f9856b17722c8969773c229d16c92d3360d85ec02976"
+  },
+  {
+    "path": "public/fonts/DejaVuSerif.ttf",
+    "sha256": "47d363d2d6235e8177f6077035a3079034c9b01236ed5fa844285130b56315a3"
+  },
+  {
+    "path": "public/fonts/LICENSE.txt",
+    "sha256": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+  },
+  {
+    "path": "public/images/placeholder.png",
+    "sha256": "9cb893854f8246f62a18cb0138379a1a18d840acbaf3f85cfc7af0e1b4c13f73"
+  },
+  {
+    "path": "src/assets/hallbarhet-kpi-underlag.xlsx.asset.json",
+    "sha256": "f8a0f7055f9147d4b4b2890f9f354abc378a2c116deaba4bdb06566346d84e09"
+  },
+  {
+    "path": "src/assets/intern-kontroll-atgarder-poster.jpg.asset.json",
+    "sha256": "a24061d1513068745de1fc30d90408a89f6cb70713f75c61c36c977505adf40d"
+  },
+  {
+    "path": "src/assets/intern-kontroll-atgarder.mp4.asset.json",
+    "sha256": "f8a0f7055f9147d4b4b2890f9f354abc378a2c116deaba4bdb06566346d84e09"
+  },
+  {
+    "path": "src/assets/intern-kontroll-atgarder.vtt.asset.json",
+    "sha256": "f8a0f7055f9147d4b4b2890f9f354abc378a2c116deaba4bdb06566346d84e09"
+  },
+  {
+    "path": "src/assets/intern-kontroll-kontroller-poster.jpg.asset.json",
+    "sha256": "a24061d1513068745de1fc30d90408a89f6cb70713f75c61c36c977505adf40d"
+  },
+  {
+    "path": "src/assets/intern-kontroll-kontroller.mp4.asset.json",
+    "sha256": "f8a0f7055f9147d4b4b2890f9f354abc378a2c116deaba4bdb06566346d84e09"
+  },
+  {
+    "path": "src/assets/intern-kontroll-kontroller.vtt.asset.json",
+    "sha256": "f8a0f7055f9147d4b4b2890f9f354abc378a2c116deaba4bdb06566346d84e09"
+  },
+  {
+    "path": "src/assets/intern-kontroll-risker-poster.jpg.asset.json",
+    "sha256": "a24061d1513068745de1fc30d90408a89f6cb70713f75c61c36c977505adf40d"
+  },
+  {
+    "path": "src/assets/intern-kontroll-risker.mp4.asset.json",
+    "sha256": "f8a0f7055f9147d4b4b2890f9f354abc378a2c116deaba4bdb06566346d84e09"
+  },
+  {
+    "path": "src/assets/intern-kontroll-risker.vtt.asset.json",
+    "sha256": "f8a0f7055f9147d4b4b2890f9f354abc378a2c116deaba4bdb06566346d84e09"
+  },
+  {
+    "path": "src/assets/kaptenen.png",
+    "sha256": "9cb893854f8246f62a18cb0138379a1a18d840acbaf3f85cfc7af0e1b4c13f73"
+  },
+  {
+    "path": "src/assets/org-logo.png.asset.json",
+    "sha256": "a24061d1513068745de1fc30d90408a89f6cb70713f75c61c36c977505adf40d"
+  },
+  {
+    "path": "src/assets/planera-arrow-hero.png",
+    "sha256": "9cb893854f8246f62a18cb0138379a1a18d840acbaf3f85cfc7af0e1b4c13f73"
+  },
+  {
+    "path": "src/assets/podd-avsnitt-1.m4a.asset.json",
+    "sha256": "f8a0f7055f9147d4b4b2890f9f354abc378a2c116deaba4bdb06566346d84e09"
+  },
+  {
+    "path": "src/assets/podd-avsnitt-2.m4a.asset.json",
+    "sha256": "f8a0f7055f9147d4b4b2890f9f354abc378a2c116deaba4bdb06566346d84e09"
+  },
+  {
+    "path": "src/assets/podd-lyssnare.jpg",
+    "sha256": "d5c6e7cfc112ea6e8744a7be4b562b5e7f3582a33ca44628270c10244eb6a93c"
+  },
+  {
+    "path": "src/assets/rodret-introfilm.mp4.asset.json",
+    "sha256": "f8a0f7055f9147d4b4b2890f9f354abc378a2c116deaba4bdb06566346d84e09"
+  },
+  {
+    "path": "src/assets/rodret-splash-red.png",
+    "sha256": "9cb893854f8246f62a18cb0138379a1a18d840acbaf3f85cfc7af0e1b4c13f73"
+  },
+  {
+    "path": "src/assets/rodret-splash.png.asset.json",
+    "sha256": "a24061d1513068745de1fc30d90408a89f6cb70713f75c61c36c977505adf40d"
+  },
+  {
+    "path": "src/assets/uppfoljning-kompass-hero.png",
+    "sha256": "9cb893854f8246f62a18cb0138379a1a18d840acbaf3f85cfc7af0e1b4c13f73"
+  },
+  {
+    "path": "src/components/administration/alla-personer.tsx",
+    "sha256": "9c8189ff0dce32a20f71c2fba083ba78fd3ad6ac305a3094914e042c2191e479"
+  },
+  {
+    "path": "src/components/administration/andra-namn.tsx",
+    "sha256": "c86b0f61749d4c00ddf01f1488eff3b3b4beb1811f2708c06ec8ab5efb66ad9f"
+  },
+  {
+    "path": "src/components/administration/anvandare-section.tsx",
+    "sha256": "d87b502fec942ca10af2454b5ef14b93e4b8befd67ff5b9b5f127ae99fd65cfc"
+  },
+  {
+    "path": "src/components/administration/enheter-admin.tsx",
+    "sha256": "8fd3aa4a145eed1553dfbe58cbc2b053913cb024b4673edee953f6ea7e20e469"
+  },
+  {
+    "path": "src/components/administration/enheter-utan-chef.tsx",
+    "sha256": "1fee9b16358b3ce8811613b3a59ea5282caad2a9f1b73b63b55c91ea6d5c6b20"
+  },
+  {
+    "path": "src/components/administration/entra-organisation.tsx",
+    "sha256": "446fe69f79975ff4cbd16af90ecc33711a50ee7dffcc5203ed47484cd9c0313a"
+  },
+  {
+    "path": "src/components/administration/hallbarhet/hamta-kundenkat.tsx",
+    "sha256": "91a418e938b6074ad64891e2aa394437bd1bf452f1a67f1fb41ad9252b2680bd"
+  },
+  {
+    "path": "src/components/administration/hallbarhet/kpi-admin.tsx",
+    "sha256": "417b7a7b974b1bd2c1679a1f31c5868d2a36b2f62b530654588947ed9ccf694a"
+  },
+  {
+    "path": "src/components/administration/hallbarhet/kpi-dialog.tsx",
+    "sha256": "f2ee290b56677e732ee1699337c3cd22c4095af0b852dd9a478c4683616643c3"
+  },
+  {
+    "path": "src/components/administration/hallbarhet/kpi-varden.tsx",
+    "sha256": "67e7adce6d7bea1d4f74add9e567a9213e0ea1215c11441b5ef7ab3f4a100185"
+  },
+  {
+    "path": "src/components/administration/hallbarhet/omrade-admin.tsx",
+    "sha256": "14ba66c9b858cdd7587ffa46b0655bc1f45c90356170dad5662d230b67eb862f"
+  },
+  {
+    "path": "src/components/administration/hallbarhet/omrade-rad.tsx",
+    "sha256": "4b984a06201d4cbe6f827d06c01e83ded63cdd2cb6ec3a609f02d13e515ef598"
+  },
+  {
+    "path": "src/components/administration/hallbarhet/uppfoljning-admin.tsx",
+    "sha256": "01fd6ce590eea683ae0d845d5f3c6774eedcd0e334a2be73997d4c41750bf665"
+  },
+  {
+    "path": "src/components/administration/lagg-till-chef.tsx",
+    "sha256": "438d5027a4f4cb93c5e9c42164be90e0215a7591e568edda758d553438fc2191"
+  },
+  {
+    "path": "src/components/administration/notis-mejl.tsx",
+    "sha256": "1997d068fbc2b42045e87091a2245d8b17e2beaa936d34c6e6b83bfdceb3e23e"
+  },
+  {
+    "path": "src/components/administration/testanvandare-card.tsx",
+    "sha256": "bfcd30b05ad9d3b0982776ea5a779bf5667c86b6b57317c32a18af688c86cce3"
+  },
+  {
+    "path": "src/components/administration/visa-som-knapp.tsx",
+    "sha256": "283a87a8d9bcbaa1565902fd6696d405530503f2f07279d0ba76d03ea78d53f4"
+  },
+  {
+    "path": "src/components/ai-granskning-panel.tsx",
+    "sha256": "0faac751ffec25b1df85d40696e37cc55749636368521577725f0735b2602173"
+  },
+  {
+    "path": "src/components/ai-mal-flaggor.tsx",
+    "sha256": "eda60d3da8f6cde100a49133e358407b8a1ff5419e25d1baddc3ff6db5c8f54b"
+  },
+  {
+    "path": "src/components/aktivitetslista-formular.tsx",
+    "sha256": "48655266751947443a73debc79437fced3bd2a3365d1783191b652cccdb0833e"
+  },
+  {
+    "path": "src/components/aktivitetsmedverkande.tsx",
+    "sha256": "ac8ccf2f8e885e187cd7ae05cc85ad763cc9bd48d248f027333a9c9b55d1adcb"
+  },
+  {
+    "path": "src/components/ansvarig-picker.tsx",
+    "sha256": "42c9244afe5577245bc2806a8ddf2a1510f5ce3c48e3c3e2a391b19fffd8ebe4"
+  },
+  {
+    "path": "src/components/ar-select-items.tsx",
+    "sha256": "aa14efc26af235ab65a451551944f25495e42c104360e8c6bc8263d301ad808e"
+  },
+  {
+    "path": "src/components/beror-aven-omraden.tsx",
+    "sha256": "5ed9399af50f1b579284d6861c1626964a4c4ea8a3c0c85a76c2fb8ec73d8e70"
+  },
+  {
+    "path": "src/components/bilaga-section.tsx",
+    "sha256": "75453ade170db5003eb6852b353f38d1ad507ec7ea2cccc4922456c7c3f316f7"
+  },
+  {
+    "path": "src/components/budget-planering.tsx",
+    "sha256": "918cd7026b24df074278463ee206ea2a85743f7ba60a3479acc6de1056800442"
+  },
+  {
+    "path": "src/components/chef-dialog.tsx",
+    "sha256": "b5e6401d86d915a61782ece3c5efd121c48c9cd585a40fbd0a2166def71121f8"
+  },
+  {
+    "path": "src/components/command-palette.tsx",
+    "sha256": "37bd726fb8227d572bcd6d15ead7f5254ca9221e8331afc4d1494568362fbce4"
+  },
+  {
+    "path": "src/components/datum-falt.tsx",
+    "sha256": "e76484c9bd7d754c1d8e1422d92e2a6f0589cdb8b76433a026a813d2c21c0d1d"
+  },
+  {
+    "path": "src/components/deadlines-section.tsx",
+    "sha256": "8cf7eff42fbd81d40787a865f4b5ca62795f282b75d286106e8385a20e6c0119"
+  },
+  {
+    "path": "src/components/dela-rapport-dialog.tsx",
+    "sha256": "9d85dab1a1caeae0d0728daa7b6fb4dbde5045b17ce458bc5348daba5da99795"
+  },
+  {
+    "path": "src/components/delomrade-valjare.tsx",
+    "sha256": "285c2749110892ba504184d71320e4c2854ad3b23d40933b32ce730c2f9a8720"
+  },
+  {
+    "path": "src/components/delomraden-admin.tsx",
+    "sha256": "0e174fd58be13bddfec205e2c4e77cf2a778936f4063da25359bae123e8a25c6"
+  },
+  {
+    "path": "src/components/delomrades-mal.tsx",
+    "sha256": "91cea8798a44f0afef296399b3dca37664e0a506338e613878c28547e746b657"
+  },
+  {
+    "path": "src/components/do-board/pipen.tsx",
+    "sha256": "d0aab7a253e165a39b46625ed35f3d5cb3032479a6eef8d1baafa89736665119"
+  },
+  {
+    "path": "src/components/do-board.tsx",
+    "sha256": "aae995538796020e92ee8e99b53e52ab143e7da664b405e86f4f2c512fa8d3a5"
+  },
+  {
+    "path": "src/components/dra-tillbaka-inskick.tsx",
+    "sha256": "da7b53997b35d023add72dfd77bcf1ba172cdb6351bc7e05504e3293bc63ed54"
+  },
+  {
+    "path": "src/components/ej-inskickade.tsx",
+    "sha256": "e05a702f9ed3d6bf3affe29ad8c20c313b90326174c3882020241a7d2eb7d5ea"
+  },
+  {
+    "path": "src/components/enhet-tree-select.tsx",
+    "sha256": "2b5e61785ce743b5f953fbf81cceb0f687508f6930a0737f7e5cd0dece01f900"
+  },
+  {
+    "path": "src/components/enhetsaterkoppling.tsx",
+    "sha256": "b3e1496a08429a9d7277ff37d4054070814f4a99afdb496a5b9445e03a7c756a"
+  },
+  {
+    "path": "src/components/enhetsbedomning.tsx",
+    "sha256": "b0b99ee3d602cb2d0ba39b766c44d75916056ca93794ebea4565af99ffe8fd12"
+  },
+  {
+    "path": "src/components/enhetsplan-export.tsx",
+    "sha256": "5b7010d6741cbdd72b5ccc0e1a7d841965b6caab79d8a2c2e23f9cfab36e4678"
+  },
+  {
+    "path": "src/components/entra-info.tsx",
+    "sha256": "a44447c1cf91d2901918d929d60717d1e5bc1f80552645344b98e5ae5dc6158c"
+  },
+  {
+    "path": "src/components/framtidsbild-kort.tsx",
+    "sha256": "c21fc989918aa935c153be6e0d6276920bde34888c3f02399c2ef7acda191fc4"
+  },
+  {
+    "path": "src/components/granskning-jamforelse.tsx",
+    "sha256": "449ef2952ab1a033159f75a9d91b3b1e61369a8ee7f4e738ee18ebf288db821c"
+  },
+  {
+    "path": "src/components/granskning-tidslinje.tsx",
+    "sha256": "4ae68ddd64cc017bc82ceed53cc98193d41b8dc06f155e78984acd64903bcb8a"
+  },
+  {
+    "path": "src/components/hallbarhet/ansvar-ruta.tsx",
+    "sha256": "3181902272a17202d2768097b02bc896798c4a1949733243972ade82f854d3a0"
+  },
+  {
+    "path": "src/components/hallbarhet/ansvar-vy.tsx",
+    "sha256": "aa41cc042a936c8666016436b9ba95a4cd75912eb3768f8cf8c271335cb6b5aa"
+  },
+  {
+    "path": "src/components/hallbarhet/kpi-tabell.tsx",
+    "sha256": "2deb77ddde565a908db891e0980cf7d76cf854678938d341fc329966b7a4f85a"
+  },
+  {
+    "path": "src/components/hallbarhet/kpi-uppfoljning.tsx",
+    "sha256": "d3382d7c72bd21737c8badcf4c1acdba58e6dbcc681541177247f8a83a8fd2ca"
+  },
+  {
+    "path": "src/components/hallbarhet/mognad-etikett.tsx",
+    "sha256": "3c7788c8bb048035533950ca9d4a272850f574f721ddc0b321c2d910f1592bd8"
+  },
+  {
+    "path": "src/components/hallbarhet/mognad-per-omrade.tsx",
+    "sha256": "39c6d46936eac7743e582b7c39d135b46ad6aaf386e21469b281c7310ad6a77e"
+  },
+  {
+    "path": "src/components/hallbarhet/mognad-siffror.tsx",
+    "sha256": "86ae4619ae31edf5927a5beee2483260275976b2d7a06796eef10291e1b1c7fb"
+  },
+  {
+    "path": "src/components/hallbarhet/styrande/kaptenen-analys.tsx",
+    "sha256": "d25d902299ea6f1d1c119184c7a79f656fc01a24af115fe30053232383f2ecee"
+  },
+  {
+    "path": "src/components/hallbarhet/styrande/krav-dialog.tsx",
+    "sha256": "f4df03fc289c7ae128b17f5baf1518bd1f1eef17e88bc5ffbd70b3e4b99b5bea"
+  },
+  {
+    "path": "src/components/hallbarhet/styrande/styrande-dokument.tsx",
+    "sha256": "d79f519c42ce7eea704a5a04fab6a440c2b5c638b8dfbdf77a475258b94a1694"
+  },
+  {
+    "path": "src/components/hallbarhet/uppfoljning/indikatorunderlag.json",
+    "sha256": "a360ea40a955cae9ab01e063d8349bb8d0874d9a4cd0b47e7412783e48b0bc52"
+  },
+  {
+    "path": "src/components/hallbarhet/uppfoljning/underlag.ts",
+    "sha256": "72fb8e95b00336bde0a4c3a593005512597797b22fc2d46392edf76d84b92aff"
+  },
+  {
+    "path": "src/components/hallbarhet/uppfoljning/uppfoljning-underlag.tsx",
+    "sha256": "83c92440130a4d9e78f75c27bc7b70c0a8955dc8d52a989b98234ce5dc84912f"
+  },
+  {
+    "path": "src/components/hallbarhet/utveckling/aktiviteter-omrade.tsx",
+    "sha256": "8cd65fc1b3dd83587a62f4f6fa5615d253824b572f66cce9fae3ec8bf803e358"
+  },
+  {
+    "path": "src/components/hallbarhet/utveckling/forklaring.tsx",
+    "sha256": "3005714932461c09037e7872424a2520f699f48b97c0943d5d3b6bcbd6b1f5ce"
+  },
+  {
+    "path": "src/components/hallbarhet/utveckling/kpi-detalj.tsx",
+    "sha256": "2b37ed1164f8095de0c71b48839e46c17a0db17b9e0f4802757e89c4995053ac"
+  },
+  {
+    "path": "src/components/hallbarhet/utveckling/kpi-kort.tsx",
+    "sha256": "85813a791c00186e8d5c10eed381bc53d436b1ba55e48fb60cb8f8aac9dc1ebd"
+  },
+  {
+    "path": "src/components/hallbarhet/utveckling/linjegraf.tsx",
+    "sha256": "87bd0a0583e1c523b47acec46382279ffdc96bc4537fd6448ca492a112370e3b"
+  },
+  {
+    "path": "src/components/hallbarhet/utveckling/nedbrytning.tsx",
+    "sha256": "808cf7ea4ad4d402f3e2f25274153608aee3d44a514cbb9a4f156042df0c80c4"
+  },
+  {
+    "path": "src/components/hallbarhet/utveckling/sparkline.tsx",
+    "sha256": "77f16d1421094c3dbb5f75f842b96d5bfa1be6fbdffafa26cb57d22d6ed1ca08"
+  },
+  {
+    "path": "src/components/hallbarhet/utveckling/trendpil.tsx",
+    "sha256": "c06f1d66bcf20c4173e6ceddf5fec5bb1a500372b1dc176cbdbf9ac3ee740992"
+  },
+  {
+    "path": "src/components/hallbarhet/utveckling/utveckling.tsx",
+    "sha256": "234d8f23624768d71475e6694f1022fa379fa4a73cca22989d7a1a04c531659c"
+  },
+  {
+    "path": "src/components/hallbarhet-andra-tanke.tsx",
+    "sha256": "debff4f7078d9d67532a1b167b88b92dd17ba9e5ecd0644222ffa646847c902e"
+  },
+  {
+    "path": "src/components/hallbarhet-granskning.tsx",
+    "sha256": "e480f6538a67d4cbd08354e130e55009c796e10b3b2bd303909b4270b216c71d"
+  },
+  {
+    "path": "src/components/hallbarhet-hem-kort.tsx",
+    "sha256": "ee1c3baff0c28cffc1355c9d83bee4797d398fa194fc55094c2b6847fab82850"
+  },
+  {
+    "path": "src/components/hallbarhet-kpi-forslag.tsx",
+    "sha256": "3c1fcd854720021b6e68248a747d51c602eab1b59946c8cc4d558af798ff0f1e"
+  },
+  {
+    "path": "src/components/hallbarhet-valjare.tsx",
+    "sha256": "5f82054822441e8e2159667ef2da1144d26c9fcb22bb5a79e6509c3231326401"
+  },
+  {
+    "path": "src/components/hallbarhetsbidrag-forslag.tsx",
+    "sha256": "9ff6eaa57c762fe9e7dba377991d03ecec7ca15a6b65a1cc7f08dbf575e7fddc"
+  },
+  {
+    "path": "src/components/hallbarhetsperspektiv.tsx",
+    "sha256": "e2168c00509bbcdd3e5a977fd4a0926286437dad882ce1d746144741dcb3c38a"
+  },
+  {
+    "path": "src/components/hem-panel.tsx",
+    "sha256": "2ba73a57c5bb0c6367ee01708f41706ba40c00a2d2b3b35375c3ec35532377f8"
+  },
+  {
+    "path": "src/components/hjalp.tsx",
+    "sha256": "e08f1a905d906a02262d40af8b4d828aa4f56f31fe7f20e686ac9caa196c6229"
+  },
+  {
+    "path": "src/components/impersonation-banner.tsx",
+    "sha256": "cd4b75a7d4420d2aeee1f4fd9f2c40e1b2c73c4866d436f589427d5d40d3a4f2"
+  },
+  {
+    "path": "src/components/internkontroll-filmer.tsx",
+    "sha256": "f0d86a3411cc745b57553bb578ceb2c4919874f75dd9d56618241df697a5f432"
+  },
+  {
+    "path": "src/components/internkontroll-flode.tsx",
+    "sha256": "8a1d2b16ec17b876d35c399a9a049f69a4fa04f3bdb8b84c4683f8b6434dc897"
+  },
+  {
+    "path": "src/components/internkontroll-process.tsx",
+    "sha256": "672aef71abb530f1a68d8d1110ee4c5586c9e7abcb3732efa796ac3ab288cb5d"
+  },
+  {
+    "path": "src/components/internkontroll-riskguide.tsx",
+    "sha256": "4d984b85fcff56dd1a9f70ec67ab4fd395e910d0441ad9536fc28686cd0248a4"
+  },
+  {
+    "path": "src/components/internkontroll-riskunderlag.tsx",
+    "sha256": "c440b634e43b80bab840d4cc1429992a2ec78b530cccc6708f85259276768edc"
+  },
+  {
+    "path": "src/components/introfilm.tsx",
+    "sha256": "3bda6583bc6b20263c66ce86210d1ba8823caf897d7fab04e29dc76ae6e977f8"
+  },
+  {
+    "path": "src/components/kaptenen-widget.tsx",
+    "sha256": "32fbe12383a74b66b6316133acaa4db0a8bd3cbcf030d2ff65fc00487aa5cfbc"
+  },
+  {
+    "path": "src/components/klar-filter.tsx",
+    "sha256": "e7dd7332690d1b5bb4b645affed2ed5b57f9638b6d234e6f15c148755e798142"
+  },
+  {
+    "path": "src/components/kontroll-forslag.tsx",
+    "sha256": "9f9fdf8c7810e680f743698183c3d6dddf6fb56617509fd439e3906cfd0628ab"
+  },
+  {
+    "path": "src/components/mal-andringar.tsx",
+    "sha256": "c4587bde521555d8a6a7afd683e57af0bca7a58cc3f6ed5553a6e8071163ed36"
+  },
+  {
+    "path": "src/components/mal-ansvariga-picker.tsx",
+    "sha256": "9fad7066bdbc551f9694a710fba08ff74908107e478dff178c7b105adf10b388"
+  },
+  {
+    "path": "src/components/mal-chatt.tsx",
+    "sha256": "6c21a104f912dd2566f86508267f9710982a95533192ff12675e5bc2324a693d"
+  },
+  {
+    "path": "src/components/mal-dialog-hem.tsx",
+    "sha256": "500430ee77c79ab507efddd3994887617359718b099c1e198c81dde6123cb376"
+  },
+  {
+    "path": "src/components/mal-dialog-spalt.tsx",
+    "sha256": "b9fd57a2dfb5f28de53b4068391e59d006aef8419e97761e710646c5ebbf4b70"
+  },
+  {
+    "path": "src/components/mal-hallbarhet-forslag.tsx",
+    "sha256": "f5bb64b4e08d50cde83bc79a85e16e34725bb68ff7a2122cc61e5d8d213f8d2d"
+  },
+  {
+    "path": "src/components/mal-historik.tsx",
+    "sha256": "6b09c426494b80d636d6ed0ed8d28347b3faacd303a24626fd55480bf8c985cc"
+  },
+  {
+    "path": "src/components/mal-overblick.tsx",
+    "sha256": "201631896378f4afc20ecc6056ec6f860164bcac95212c315436fcb367e1373b"
+  },
+  {
+    "path": "src/components/mal-registrering.tsx",
+    "sha256": "d1a90234340c483627ad31bedc924363380338aa9daf6c2383329942252ad175"
+  },
+  {
+    "path": "src/components/mal-underlag-panel.tsx",
+    "sha256": "215419a7fa349bec4494bf0d475360571efecb880ba29a85296fc3a98cac2763"
+  },
+  {
+    "path": "src/components/malhelhet-panel.tsx",
+    "sha256": "93f509b2e75214b6915cdd8db5d49da9d4ecc4309bada30e1e351cb8272c2269"
+  },
+  {
+    "path": "src/components/malinnehall-oversikt.tsx",
+    "sha256": "631a90bad5d95a27b3833c1ef8e717d3710c1bb95e5ad9c7cfe9b3886d6acac3"
+  },
+  {
+    "path": "src/components/maloverblick.tsx",
+    "sha256": "be142c871e0042972a22745774c49871bcfd910b18f73219b7c9cca026cc8459"
+  },
+  {
+    "path": "src/components/malverkstan/affarsmal-kort.tsx",
+    "sha256": "495884ca7d673e33135f093f8e2d0de5cb660cd571b433e892b5b76f254d8441"
+  },
+  {
+    "path": "src/components/malverkstan/avslutning-malverkstad.tsx",
+    "sha256": "d4d9adf45e4effb38a07f6de6eb906a135cd869e758a00f00da2c319b3d95205"
+  },
+  {
+    "path": "src/components/malverkstan/delta-qr.tsx",
+    "sha256": "069f76d8d90f3031a7c0f75d9856fe91634961377c93bea24e964972cff71903"
+  },
+  {
+    "path": "src/components/malverkstan/enkat-underlag.tsx",
+    "sha256": "fb11fb0a889731d2b95695e8ffa7c9589bca16efc70d8e0032781ffec09509e1"
+  },
+  {
+    "path": "src/components/malverkstan/ert-underlag.tsx",
+    "sha256": "57c3d53a5f719bbc2ad0383a67f9acb1db2895199bac50ab0463738714c4dde6"
+  },
+  {
+    "path": "src/components/malverkstan/fokusomraden-kort.tsx",
+    "sha256": "0bb0b13d922e7d9d54378c71ef55f5a12761f357ec9a8ca46e57ef5aa3cf4438"
+  },
+  {
+    "path": "src/components/malverkstan/inspel-samling.tsx",
+    "sha256": "27d67df4b24bc8c01de18d0856e73152cf85d842d840fecfcaf7e62f4014f949"
+  },
+  {
+    "path": "src/components/malverkstan/malformulering-lista.tsx",
+    "sha256": "c521ed96c9acaa51aeae9ab3679ef26d96ed234164038080204d089c18d768b3"
+  },
+  {
+    "path": "src/components/malverkstan/malformuleringsforslag.tsx",
+    "sha256": "9e1a69e43130d4f9df4e81aea8588060df1ec58d33d816c98fc07d46e5af288e"
+  },
+  {
+    "path": "src/components/malverkstan/malkoll-panel.tsx",
+    "sha256": "041f9c4be4b2d097e44c9c2f66f288d8cb72eae14ae674189655ba94cfefaecd"
+  },
+  {
+    "path": "src/components/malverkstan/moment-flode.tsx",
+    "sha256": "21fee3f80c757c5a1cb58d9908d74a3340cae02b266f97710cd925529f293552"
+  },
+  {
+    "path": "src/components/malverkstan/niva-vagledning.tsx",
+    "sha256": "8cd1893118c4f2b6bfc07fc5017b88a1270258d6f4997a7f97934fddf73d878e"
+  },
+  {
+    "path": "src/components/malverkstan/ny-session-dialog.tsx",
+    "sha256": "0d3393ceff503100fbbc49eb2b6e6e54e44d95d26aed38819c8f2e43884d885f"
+  },
+  {
+    "path": "src/components/malverkstan/onskat-lage.tsx",
+    "sha256": "18e40a051c299676b08cb4e6891f2babf4c20c2347c154f624f8db41f9641a4f"
+  },
+  {
+    "path": "src/components/malverkstan/overfor-malen.tsx",
+    "sha256": "8bc220d7bb5c84f8f10dace0e90aa2ed266909ed221c81d6f110546bb81b3ccb"
+  },
+  {
+    "path": "src/components/malverkstan/pass-timer.tsx",
+    "sha256": "ac18e149a8ac5bba0e51d6fb85df50e4a00c35b482689270048249ab9f3b77e1"
+  },
+  {
+    "path": "src/components/malverkstan/podd-stund.tsx",
+    "sha256": "0b1d8734f695ef023cb7fee32eb63b9fe5e7e8104a71412b4123fe75591884de"
+  },
+  {
+    "path": "src/components/malverkstan/steg-affarsplan.tsx",
+    "sha256": "578a7308b7cef45c4bf280b474ed16b3fc3e5d6e76cce747784099e312fb6063"
+  },
+  {
+    "path": "src/components/malverkstan/steg-forflyttning.tsx",
+    "sha256": "1b4ad445a3180ebdaec6e76ee053474726724711da33670b07d66d03bee99c16"
+  },
+  {
+    "path": "src/components/malverkstan/steg-hyresgaster.tsx",
+    "sha256": "a9e336554aa6cfb563da5f6f5f6afeecdf72a72e8aa06cd398ba3952258bf64e"
+  },
+  {
+    "path": "src/components/malverkstan/steg-ideer.tsx",
+    "sha256": "1c0b13f8e516c1a68ff2435a246c35c8b56003da26663e7a7cee14987c89ae56"
+  },
+  {
+    "path": "src/components/malverkstan/steg-intro.tsx",
+    "sha256": "5da10a6e4822d809704c7cfeb4e4b892e256660a507b068f6006dd1b327f79ef"
+  },
+  {
+    "path": "src/components/malverkstan/steg-namn.ts",
+    "sha256": "a0b1fd4ffa41cce95ac5418dce2dc0f133548f14a6cd4afc183249994d46b1eb"
+  },
+  {
+    "path": "src/components/malverkstan/steg-nulage.tsx",
+    "sha256": "0a348931baa74b0a51ff148b4f309d74648110d4ec0615180e6a9bbe8eb870ef"
+  },
+  {
+    "path": "src/components/malverkstan/steg-onskat.tsx",
+    "sha256": "377297ce89b1a1159e66d53603c5a8d121c980c81f0ac74e366005cdbe9f8124"
+  },
+  {
+    "path": "src/components/malverkstan/steg-podd.tsx",
+    "sha256": "4c3065db1fe6243c2390d3950f7b1f68943d86d3980ac83e9cd1004b9f734be8"
+  },
+  {
+    "path": "src/components/malverkstan/steg-popup.tsx",
+    "sha256": "64352ecbb3edf35fc6571fd7993e526c07d379f4d019c2a700db13a27b6163d0"
+  },
+  {
+    "path": "src/components/malverkstan/steg-teamet.tsx",
+    "sha256": "1a3ecee839c57f8ab29ccf5ba371387ac8d7649d19bebbd2f2aa94d783aa40b6"
+  },
+  {
+    "path": "src/components/malverkstan/team-bord.tsx",
+    "sha256": "516a60ee5a6036aced8a2e6ad025493b4b391935f50aff0d74d1e846ea7e03a5"
+  },
+  {
+    "path": "src/components/min-behorighet-ruta.tsx",
+    "sha256": "e0d123fa6df0841e6d6920e696817917322e78e183e28f3d4f68cf72a86c46f1"
+  },
+  {
+    "path": "src/components/mina-uppgifter-kort.tsx",
+    "sha256": "44f461dac71a7f123fffc3a1bf47147583022e151d140341d8f2c3dd527a950f"
+  },
+  {
+    "path": "src/components/notis-bell.tsx",
+    "sha256": "bb4060150eebf71faf336c422b6f80cf610d3e9fb7a335119d8730b90114c59d"
+  },
+  {
+    "path": "src/components/nya-svar-panel.tsx",
+    "sha256": "e286ab867f6a3ea285b4ec9f9f9b71dc1a0a428a362823f39a48d64b291af44c"
+  },
+  {
+    "path": "src/components/omradesprofil-kort.tsx",
+    "sha256": "75e9fe60ff9fcd195922875d6d6339618687733f374c2b7c9b6e213a207a314b"
+  },
+  {
+    "path": "src/components/onboarding-tour.tsx",
+    "sha256": "bc3ca5eb84e35d6d43e0bfadd2063d5dc1b65f619ec56947ab914a448c9af47c"
+  },
+  {
+    "path": "src/components/oppna-mal-komplettering.tsx",
+    "sha256": "d96735898cf948daefe7e6f9e9fa947bec6c2fa0d920e23c55390360d0528cf9"
+  },
+  {
+    "path": "src/components/org-tree-label.tsx",
+    "sha256": "b090005388688c97f03f49561d5045db7649dc47fab0a80c8c71b16ee51cb7bf"
+  },
+  {
+    "path": "src/components/overgripande-mal-card.tsx",
+    "sha256": "c55224731f43bb78bd1381e80c2255b2248ea203675b53ca5263ab9bb291ce40"
+  },
+  {
+    "path": "src/components/oversikt-per-omrade.tsx",
+    "sha256": "8cf824de3f68f2dabbd1fd43f442da683e54f9feaa638ace4dd02898bb65acda"
+  },
+  {
+    "path": "src/components/page-header.tsx",
+    "sha256": "f811808b4345fbebf47cfbe944e24f4ebe6ec742d1ae7223fd77dabd67690a9d"
+  },
+  {
+    "path": "src/components/period-las.tsx",
+    "sha256": "b3624805b5bb4d8199288474d1be328b013397eff08c0e5ab659044251cbe137"
+  },
+  {
+    "path": "src/components/period-selector.tsx",
+    "sha256": "a409dc0f8711db0cd6e5db464366e9f441a8c780e5bfd83601307cdd4a3179ba"
+  },
+  {
+    "path": "src/components/perioder-section.tsx",
+    "sha256": "9a5a1bad67b89b1a2da1b8ee4c1529cebd60fd4d30d6170036be05fa8db7fb34"
+  },
+  {
+    "path": "src/components/rik-text.tsx",
+    "sha256": "febebafc16f4f1d2c03b6023743b959107c3359f33b6121fae27cc5edf871afd"
+  },
+  {
+    "path": "src/components/risk-andra-bedomning.tsx",
+    "sha256": "09637e39b940112ae51bff2f1fabd2e8964b42a63b359134f5ef6f68c652ee1b"
+  },
+  {
+    "path": "src/components/risk-enhetshantering.tsx",
+    "sha256": "7a540bbdb233c373639e059ec3d2df04581c6ef47cff52d1b9c47ada16389c75"
+  },
+  {
+    "path": "src/components/risk-malkoppling.tsx",
+    "sha256": "9b79a9347d279a0135c01113784f943a5ecff32dbf381d9d7306bb863ada5faf"
+  },
+  {
+    "path": "src/components/riskmatris.tsx",
+    "sha256": "5cd627802fef79e202cb35afb2d558e9754edd5b3cb402fa31280d1e9ca78fe7"
+  },
+  {
+    "path": "src/components/rodret-splash.tsx",
+    "sha256": "0a3eb419a4c9f888edd49d80b8c68ef92211f6c9d02054c28a5be5f9d3c6e2fa"
+  },
+  {
+    "path": "src/components/scope-picker.tsx",
+    "sha256": "2f2b0ad16ec9c4e04b77090d0a8e92fcbc829f799d26a682c2fe18697d0dcba7"
+  },
+  {
+    "path": "src/components/skicka-in-utkast.tsx",
+    "sha256": "55906f259682f2294ef3c4b1bc09bca0474bd2121d9e5a176e0fd989ccf16966"
+  },
+  {
+    "path": "src/components/stycken.tsx",
+    "sha256": "557ba1648b0f7ce3ebafa5385a037f141078591d02235038d8a4c8be37c94383"
+  },
+  {
+    "path": "src/components/tal-input.tsx",
+    "sha256": "869d06650e3d2f6a64e6077575adbade8d266d906004af869fb1dae5c567aa34"
+  },
+  {
+    "path": "src/components/tartdiagram.tsx",
+    "sha256": "c5373816174ab5bdb96a803ed85a9879004aabd0ad7183b078a7c730f2c32b48"
+  },
+  {
+    "path": "src/components/tillbaka-knapp.tsx",
+    "sha256": "c7eb27dbeb3bc8817f493e25aa38d0021af71b6838939b88bfd078e56bb67097"
+  },
+  {
+    "path": "src/components/trafikljus.tsx",
+    "sha256": "9d4e509a2b189db9e1768c675b0ac0eff0c80edd2fc915ac9a586b65d2d2f500"
+  },
+  {
+    "path": "src/components/ui/alert-dialog.tsx",
+    "sha256": "ee4d7f3341a1e5592787b7dac8e924bd226189492819f6704d8a7faf8fe64d20"
+  },
+  {
+    "path": "src/components/ui/badge.tsx",
+    "sha256": "6519775252fe729f21c60b92c7c9feefd1fe7d0a8c2cf16d6f1c2fa7e153fe75"
+  },
+  {
+    "path": "src/components/ui/button.tsx",
+    "sha256": "e39813b666ba434660ec088356a0349246b6803a4e99961295d0c82bab1ab862"
+  },
+  {
+    "path": "src/components/ui/calendar.tsx",
+    "sha256": "3205837b76f652de06126eb65ab7af601013ca989025cd21ed4cda33bd780b46"
+  },
+  {
+    "path": "src/components/ui/card.tsx",
+    "sha256": "f13878a0078a5ef9f3e92af29259fc1e93ea56ea80cb992e0c4dea4e35396459"
+  },
+  {
+    "path": "src/components/ui/chart.tsx",
+    "sha256": "81b1f692f9334ba3030213ff37eeaf2dd762b644e5d96e51ada7072109f07430"
+  },
+  {
+    "path": "src/components/ui/checkbox.tsx",
+    "sha256": "c44d02535d5c9c92807576804407dd63d01e7189dbde526e925b53885e645fd4"
+  },
+  {
+    "path": "src/components/ui/collapsible.tsx",
+    "sha256": "5f0a45d8f6ca72d37ed10bf0a85306158b67d7cbc386319186ce013ead9bc0a6"
+  },
+  {
+    "path": "src/components/ui/command.tsx",
+    "sha256": "ba8c0f8b23044ce9a5066e66d7ab7be3a3c79bfc4a0ab7dfae6ffafe439145a3"
+  },
+  {
+    "path": "src/components/ui/dialog.tsx",
+    "sha256": "e3a6de153fb15597ea95be9c4549211a297c060267787915599e3d680d476bd9"
+  },
+  {
+    "path": "src/components/ui/dropdown-menu.tsx",
+    "sha256": "c6eb5ff28e5bc3cdbe38a11d680aae56d885285e4aca7c8288609811effc04cb"
+  },
+  {
+    "path": "src/components/ui/input.tsx",
+    "sha256": "e2c58c0c3aa08ea896cd09f8d44287421942419bcd9df2a4b9cd0acae95f1baf"
+  },
+  {
+    "path": "src/components/ui/label.tsx",
+    "sha256": "9f72e2ecf16206593aa9e3c4fbc14cd8e81aa8488d57d92d4a950b30935a9fa9"
+  },
+  {
+    "path": "src/components/ui/popover.tsx",
+    "sha256": "861c18577ea5988c6f5ca00d1c677200319fd427cf8b424e59a5cca6ff24f830"
+  },
+  {
+    "path": "src/components/ui/progress.tsx",
+    "sha256": "418f612946a520d1380b7a0d058185bb6a6d09846846dd6d6904a0016152dd4a"
+  },
+  {
+    "path": "src/components/ui/select.tsx",
+    "sha256": "16c482d55f77de75bdc55fdec450ade57ac421d5dcca0ec84f0c7df780959138"
+  },
+  {
+    "path": "src/components/ui/separator.tsx",
+    "sha256": "bf5838b692e5f74fde7083280b99492dd402bce6966e912e79f5e23f14bc98eb"
+  },
+  {
+    "path": "src/components/ui/sheet.tsx",
+    "sha256": "a82f9341962e766ee925a2fe883b0a9ab5d5dd8475c402ac8e491ee37dc95fde"
+  },
+  {
+    "path": "src/components/ui/skeleton.tsx",
+    "sha256": "f4c42257d73925b0b856a3500e2cbdd918fe6744fcd6be87ef28bb88e7eb7366"
+  },
+  {
+    "path": "src/components/ui/sonner.tsx",
+    "sha256": "c3e941b0efa67bb5234aba9bab100c867de032e740e7e8e0918333dd8c4c6710"
+  },
+  {
+    "path": "src/components/ui/switch.tsx",
+    "sha256": "c3c298df4ffb56695e4a8f0ff3e37eee08437dec542a677153ec16bed0820107"
+  },
+  {
+    "path": "src/components/ui/tabs.tsx",
+    "sha256": "e9b454d2f987c83b36cc8870bba47d9355db4e8f5c733b310dbc1119a7d27654"
+  },
+  {
+    "path": "src/components/ui/textarea.tsx",
+    "sha256": "2105d15985b2a22e55ace647aa4efb112e7b396c005db0e39d500305da2058ae"
+  },
+  {
+    "path": "src/components/ui/toggle.tsx",
+    "sha256": "62e6e21993f1ab633b9f830cbbf0c181f3d161bae3a7792dbf2d842d42a2f09c"
+  },
+  {
+    "path": "src/components/ui/tooltip.tsx",
+    "sha256": "9682690fc3755d0f4b8684f2d7b1f77945876d41a45b723d0761b26804ad5010"
+  },
+  {
+    "path": "src/components/underenheternas-mal-lasning.tsx",
+    "sha256": "ec156183481d9efa48d959c93323143bf99a57da60064a7f10a83124eae3b8ef"
+  },
+  {
+    "path": "src/components/uppgift-lista.tsx",
+    "sha256": "181250795ffb3f63c1b87cf4bdd0713ea6c6c012d52ba8c5682587a011c7470d"
+  },
+  {
+    "path": "src/components/valkommen-ny-anvandare.tsx",
+    "sha256": "9b32bb10e55039553a7739ddcfeaeb835511258fd92345e6529ecbf2ddffe3eb"
+  },
+  {
+    "path": "src/components/vy-rad.tsx",
+    "sha256": "0206c1aa1bb7355489e7e22fd53f1a120077d87d1e75e9e5c6b794d2e4c4f287"
+  },
+  {
+    "path": "src/hooks/use-auth.ts",
+    "sha256": "7f5276ecbd4351919e9bd02bd627f689e27f8c20b5f0694ad14027008c82d45e"
+  },
+  {
+    "path": "src/hooks/use-chefsvar.ts",
+    "sha256": "cdc070262873ccc1406ebff3dbf72197100d1a7dcdd90d0cfd7629235c96bb5e"
+  },
+  {
+    "path": "src/hooks/use-enhetsvy.ts",
+    "sha256": "3abd8b5a13e156af04feb101217685b741881486c8666adb5056ce112fe8257a"
+  },
+  {
+    "path": "src/hooks/use-mobile.tsx",
+    "sha256": "21eff740f9e5c965c7f0782925a7e8f67ddfcdf0f58b6613550f99c3e1c454e9"
+  },
+  {
+    "path": "src/hooks/use-permissions.ts",
+    "sha256": "cc2a3c0dc7155614ea1de52a62f900fe1f114ac5acc86b60e269c21e648d0ab9"
+  },
+  {
+    "path": "src/hooks/use-steg-historik.ts",
+    "sha256": "58d6cf09f5433e7c5250b18f11998c81d6035bd50d6cfbbf94d3b1da31ea0fd5"
+  },
+  {
+    "path": "src/integrations/lovable/index.ts",
+    "sha256": "ce611a8a13e9b827b70616c9b4ff91ebfc560cbb89772e12ff0b0f441ed1e1d9"
+  },
+  {
+    "path": "src/integrations/supabase/auth-attacher.ts",
+    "sha256": "24d0dbdf8dc0fd49b391a948bd04e1db43b97a1d851acc391dd3d1b13b9797fd"
+  },
+  {
+    "path": "src/integrations/supabase/auth-middleware.ts",
+    "sha256": "0fc042c2ec276b8d7f4c7c573f39137baca7841e2849c36aab29dc6f1616e91f"
+  },
+  {
+    "path": "src/integrations/supabase/client.server.ts",
+    "sha256": "f3b4c85383ade973fa5f5cb21e913beda4ac0d7205c536c53bc58e7f831dc580"
+  },
+  {
+    "path": "src/integrations/supabase/client.ts",
+    "sha256": "fd07c64d4e312b11ff629b520abb36c613cbfa688db4096b36c53f5832dee741"
+  },
+  {
+    "path": "src/integrations/supabase/previewAuthStorage.ts",
+    "sha256": "83892d31410169f00a91f771219011b9716e1490b2cb6c9e83a8af8aac67f839"
+  },
+  {
+    "path": "src/integrations/supabase/types.ts",
+    "sha256": "87b9537fefe8d441cd9f793d3bb837c76d684eb5a4f52f32a0164e7782218d7e"
+  },
+  {
+    "path": "src/lib/affarsplan-ar.ts",
+    "sha256": "a9fae966d606bd01370cd1bbf88e3ecd461f2a1f562ffdcd79794a4fad143e21"
+  },
+  {
+    "path": "src/lib/affarsplan-import.functions.ts",
+    "sha256": "a70542aabc06c6ad1937004c1ab29cde5093fa41e336e6f7a4662bcab723a99c"
+  },
+  {
+    "path": "src/lib/affarsplan-text.server.ts",
+    "sha256": "36e3bcaf9a7cd906560ee8cd2165601ef4a2ea3cfa89faa7bc0e6c119b519379"
+  },
+  {
+    "path": "src/lib/affarsplan-word.ts",
+    "sha256": "e9cbccfdb51de10a6b93c4c23640396f11234fcf8f398a8e10c3d436c070d007"
+  },
+  {
+    "path": "src/lib/ai-fel.ts",
+    "sha256": "e8d7c133268f88177b4bf29ec55327b1c108f5a994d3eab304b785682e84d321"
+  },
+  {
+    "path": "src/lib/ai-flagga.functions.ts",
+    "sha256": "1639f50ce6be7c41f923f87d011005394674b9cc23d591fc41d80929e6f7797d"
+  },
+  {
+    "path": "src/lib/ai-forflyttning.functions.ts",
+    "sha256": "0d3f88d33e61d4d1feffa1e51a38d071130faf6e7ee2220412443ffe944d67b7"
+  },
+  {
+    "path": "src/lib/ai-forslag.functions.ts",
+    "sha256": "9b30389be352c39ace0bf604f5ab1f89aff745eb4b815d250d4bebd69a727f02"
+  },
+  {
+    "path": "src/lib/ai-gateway.server.ts",
+    "sha256": "a9f84400612c84aabcf1643723b3dfe71aff3e4d41f4904b831d8033a342d9af"
+  },
+  {
+    "path": "src/lib/ai-granskning.functions.ts",
+    "sha256": "75a01a0a130658cba7cc123cc4335108e6fc7240a2312625cee65cc834413ca3"
+  },
+  {
+    "path": "src/lib/ai-json.server.ts",
+    "sha256": "60c3c853d8cf7723e25323bb247bde77b54c74969d23196729108fe7a7c19669"
+  },
+  {
+    "path": "src/lib/ai-nulage.functions.ts",
+    "sha256": "f3201780c9d1a1a3ba2f10d7fd00a8ffccf5acaeb16058771a5ee49d8ce065d9"
+  },
+  {
+    "path": "src/lib/ai-paverkan.functions.ts",
+    "sha256": "f18355bf08c4ad413aab023d386443b6e2596429c235796a3a5934a16ef5988d"
+  },
+  {
+    "path": "src/lib/ai-rapportsammanfattning.functions.ts",
+    "sha256": "1d091146969127e8fa2ed23453b55273a4346d8872e959e7748a38c51e3abebb"
+  },
+  {
+    "path": "src/lib/ai-reflektion.functions.ts",
+    "sha256": "6a84992d7a896482ec51ba0c04da9b8d3d7610f17e08eb49c1cbf2be15476142"
+  },
+  {
+    "path": "src/lib/ai-sammanfattning.functions.ts",
+    "sha256": "34e47f98cad6e275e14b0a59a4bce83c06b0b69b55a585ead1e63ceee56b21ed"
+  },
+  {
+    "path": "src/lib/aktivitetsansvar.test.ts",
+    "sha256": "a6e7a426af61575b4d0353d606213a9d8d5ba375bfd803b736e17bb406b1c6a4"
+  },
+  {
+    "path": "src/lib/aktivitetsansvar.ts",
+    "sha256": "3158313f49747a8e23dba0e59e83c9ea607bbc2ccdfa7d27e9f455063b7b88b2"
+  },
+  {
+    "path": "src/lib/aktivitetsmedverkan.test.ts",
+    "sha256": "8bc03a2f3c6bb6c9a6b82e28871e713bb29cf59b68af0d88366e7a1a53bb6567"
+  },
+  {
+    "path": "src/lib/aktivitetsmedverkan.ts",
+    "sha256": "6b24b9bcc608759ab85ded4438d697f59a56c5f2d436c4f8ff4a6273f43e333c"
+  },
+  {
+    "path": "src/lib/aktuell-period.ts",
+    "sha256": "cb214a08f120d266d9c32f5f5fcd86353c870c06160ab53e1800770a0f6930ab"
+  },
+  {
+    "path": "src/lib/anvandare-namn.test.ts",
+    "sha256": "26330e105ae9f422701e3b525548f264923f10c3681859c9dc65620075b07afb"
+  },
+  {
+    "path": "src/lib/anvandare-roll.test.ts",
+    "sha256": "dfd5a6c8fe75e8cb0629848e78ab7fe312f773e981c322e2d8e5ec20252e84a0"
+  },
+  {
+    "path": "src/lib/anvandare.functions.ts",
+    "sha256": "dc90c3af84e4a1d48695c9413a3aef96d5080ab8517178e860f375cbd0d2b8fe"
+  },
+  {
+    "path": "src/lib/arkiv.ts",
+    "sha256": "8c58d19d225f9f17a82070be66ac00456266f72bc611442558e51adbfce30277"
+  },
+  {
+    "path": "src/lib/arsskifte.functions.ts",
+    "sha256": "518ed50a9ac1e4a07b065b596538748ebf7818b5c919f1fbd12562c2d0836cb1"
+  },
+  {
+    "path": "src/lib/budgetkommentar.test.ts",
+    "sha256": "0687fcb5f5f9c4379080585eec150a3cc232f27fb335e11a6fe887b7baef49b0"
+  },
+  {
+    "path": "src/lib/budgetkommentar.ts",
+    "sha256": "64d37f698c930b1971ac6d4c2ef3bd37eb304ccd62fbb17602e574f60be30707"
+  },
+  {
+    "path": "src/lib/data.ts",
+    "sha256": "4cc2655bd1bba91de005262ca8730baa17223742ec9f34b3d19c5327c5c0ee9b"
+  },
+  {
+    "path": "src/lib/deadlines.ts",
+    "sha256": "f6e774c8dffc5da05a49507a023939c03b690d73c76e731efe887c4465218d79"
+  },
+  {
+    "path": "src/lib/delomrade-regler.ts",
+    "sha256": "71271f30807742f2b548b1400b344acb7d4a335cdc278e682b8efb8dce8f10c7"
+  },
+  {
+    "path": "src/lib/delomraden.test.ts",
+    "sha256": "ce5879f5ce2ef12e2cef2a9b0afa03dad9e2759afd4672c81d13239babdce808"
+  },
+  {
+    "path": "src/lib/delomraden.ts",
+    "sha256": "804a3efac30d097e8d15f3851f20db785994513ccd62d5158a87240001c9d660"
+  },
+  {
+    "path": "src/lib/delta.functions.ts",
+    "sha256": "75a17a918513314907add03a6300e23a07c8a6c63c2c2408e07f6c93daff0504"
+  },
+  {
+    "path": "src/lib/do-board-sok.test.ts",
+    "sha256": "c385a3857bd18860af17f8d661d5f50fa62de4831b253023a542726a662924ae"
+  },
+  {
+    "path": "src/lib/do-board-sok.ts",
+    "sha256": "b68dc7a7bd6c52ae180c2432633a9ad865494d9f80b272fce81a67de8c93b870"
+  },
+  {
+    "path": "src/lib/do-board.ts",
+    "sha256": "1c1537cb52a3bca9d86363bb05ed48c367a43092badc9dccf4f63e4cd2d81221"
+  },
+  {
+    "path": "src/lib/enhet-scope.test.ts",
+    "sha256": "0f9fbb3c7694ddea80e6b7c9e142f429ec0f713136e5ef0c083d7f6a45acff9a"
+  },
+  {
+    "path": "src/lib/enhet-scope.ts",
+    "sha256": "589e7d9aa5b8705f2216ccc3b7156889198522104cb61682408917044f97e7e6"
+  },
+  {
+    "path": "src/lib/enhetsbedomning.test.ts",
+    "sha256": "51dd842f4f9b43c23b7ef7b5674c07b4232e8a5d02694a779c5454b4a979c69b"
+  },
+  {
+    "path": "src/lib/enhetsbedomning.ts",
+    "sha256": "4ebb5c20bca4114538c72147f86b22803e6d752f8df5bb1f591f0f437eb06ac4"
+  },
+  {
+    "path": "src/lib/enhetsbehorighet.test.sql",
+    "sha256": "277bbc27145060e3a24662343fbc134420574bce85edda51e3ee77fc7ddc457e"
+  },
+  {
+    "path": "src/lib/enhetsgranskning-regler.test.ts",
+    "sha256": "4d3d37259ea445baf33e3409d3f22143b12d33c6d06794837bc31b38ee869e97"
+  },
+  {
+    "path": "src/lib/enhetsgranskning-regler.ts",
+    "sha256": "89f2d67363b9696e635b6324c21c6edece8e9c646557d066183b4ac7129b54eb"
+  },
+  {
+    "path": "src/lib/enhetsoversikt.functions.ts",
+    "sha256": "a1e225ad476283a5462ce82a4e8a3f65746c58f38671023acdaf7bac2dea126f"
+  },
+  {
+    "path": "src/lib/enhetsoversikt.server.ts",
+    "sha256": "7a3924d1aee4717f4a149892a1f499f74c7dea463936c28b5c298370f7f8997b"
+  },
+  {
+    "path": "src/lib/enhetsplan-export.ts",
+    "sha256": "0c362a903d7c164e46ac2d60e8d2b0756b74a0134c12d41cf52046eaca79f880"
+  },
+  {
+    "path": "src/lib/enhetsplan.test.ts",
+    "sha256": "0cc028a028d227e2f05756134746ffd00ed7f08569f7aaad216be4613764965f"
+  },
+  {
+    "path": "src/lib/enhetsplan.ts",
+    "sha256": "f6325c4b66b627ee0c5bdb1a635dadfdeb861276cdb32eb41ed041fa906d6f5b"
+  },
+  {
+    "path": "src/lib/enhetsreview/responses.server.ts",
+    "sha256": "d2f88b1b51d0d1ce1d11cc35021fd40b54e9db44497f361af83b11bca096b7bd"
+  },
+  {
+    "path": "src/lib/enhetsreview/run-id.server.ts",
+    "sha256": "e1c6cb5a33abedea8ba174b1584dd683db583ea80917eb0334f58a2919494348"
+  },
+  {
+    "path": "src/lib/enkat-regler.test.ts",
+    "sha256": "f8e79f710985ff86c3f7aecd102c027b967a10c32895050d0ead6bc344e9f888"
+  },
+  {
+    "path": "src/lib/enkat-regler.ts",
+    "sha256": "0cb84a32a74de3ff81c3dfd6eb8546e5bd3b5592d8ce636166264e6402ae08d8"
+  },
+  {
+    "path": "src/lib/entra-organisation-regler.test.ts",
+    "sha256": "256b77c5898aa825f73667430e66631f10ba27c11de0e360b6312125359e7212"
+  },
+  {
+    "path": "src/lib/entra-organisation-regler.ts",
+    "sha256": "1e521ae44be0bc6e2ed431016c75378d22fb79b7d01410f7d83ae4c1cbc41800"
+  },
+  {
+    "path": "src/lib/entra-organisation.functions.test.ts",
+    "sha256": "cac6378bcc3332d343c033e9ad287ab4decbb7736991dd4ed7b128f405e5849e"
+  },
+  {
+    "path": "src/lib/entra-organisation.functions.ts",
+    "sha256": "a4146f4d014a4029356cb50f025abb9c34a3f6108c2db6c664beecaccd33c2be"
+  },
+  {
+    "path": "src/lib/error-capture.ts",
+    "sha256": "adc4f6f1c8bdae036c9605b2db8372f2c6ed9fa037487ce288e2947472cfc568"
+  },
+  {
+    "path": "src/lib/error-page.ts",
+    "sha256": "635915886f5d44a18b6add2a53959dbe2e8ba1bb3f7e597fc714650e74157bb6"
+  },
+  {
+    "path": "src/lib/fokus-export.ts",
+    "sha256": "e6838c7cdc54fa535be0bd381ad03304b97f03616433dec0cad9fde623d7eba6"
+  },
+  {
+    "path": "src/lib/formularmeddelande.test.ts",
+    "sha256": "09a237c13e6c0c88616c56384a5c42fe931bfbcf822f73f4389c342c014f478b"
+  },
+  {
+    "path": "src/lib/formularmeddelande.ts",
+    "sha256": "5333d3b52fbfd181bb7173c3274f7ec8641bb34859a4f0003fecace7fe2c9d7e"
+  },
+  {
+    "path": "src/lib/goal-run-id.server.ts",
+    "sha256": "e1c6cb5a33abedea8ba174b1584dd683db583ea80917eb0334f58a2919494348"
+  },
+  {
+    "path": "src/lib/graph-mail.server.ts",
+    "sha256": "aca45ad04737b1cd63c083bd3223bd5bed6d4fd968166c783ffb612cbdebfed8"
+  },
+  {
+    "path": "src/lib/graph-mail.test.ts",
+    "sha256": "aaec8557235cb1556e8fa1bfce51529f0f4fd4266b51d9a45ffc3a4b5af356ae"
+  },
+  {
+    "path": "src/lib/hallbarhet-ansvar.ts",
+    "sha256": "e007983ef7025c19ff64a9e3a3562450bafe04883b8c7e56901f9584cb374476"
+  },
+  {
+    "path": "src/lib/hallbarhet-etiketter.ts",
+    "sha256": "d8ab011e096496a8814c523ea9ab5ef6ba9ef425f01b174c509d823994abc209"
+  },
+  {
+    "path": "src/lib/hallbarhet-underlag.test.ts",
+    "sha256": "9bd89db91fbaafadb40c32f401e4d3182f6b5f7411e51d2c9c0f4977d86404f6"
+  },
+  {
+    "path": "src/lib/hallbarhet-varden.ts",
+    "sha256": "1d7cd761f90e40f12a66989c506a97d5d5d76353c7932e4fc18a69d1e46b026d"
+  },
+  {
+    "path": "src/lib/hallbarhet.ts",
+    "sha256": "70bc24347175413a7028f9aa3902288611fc9d87669d053d6e2c79eb38ac80a8"
+  },
+  {
+    "path": "src/lib/hallbarhetsbedomning.server.ts",
+    "sha256": "0e8a7e971a210592af193f008fc93b08791b9d22253af510eba504dde24b227f"
+  },
+  {
+    "path": "src/lib/hallbarhetsbedomning.test.ts",
+    "sha256": "c5e2c057785916633857a0749c923cfc88da7739175588944414f2e3a48a1359"
+  },
+  {
+    "path": "src/lib/hallbarhetsbedomning.ts",
+    "sha256": "8eb4654c8a65948461cd4ef822508db05ee6c806727e515a16776519df0d7644"
+  },
+  {
+    "path": "src/lib/hallbarhetsbidrag.functions.ts",
+    "sha256": "e5413ebd7f41e0f00600284b25fb6e9457fe0862d6cbca3e8e1499dbf3097635"
+  },
+  {
+    "path": "src/lib/hallbarhetsbidrag.server.ts",
+    "sha256": "7c28fcdd132c317a30af66d0b3eb65f96bf00f737a0ebcae3a3a471608241f00"
+  },
+  {
+    "path": "src/lib/hallbarhetsbidrag.test.ts",
+    "sha256": "3299c0a58585bf663bfed7b5f94c25e58196344410aee17344be9530e72ff47a"
+  },
+  {
+    "path": "src/lib/hallbarhetsbidrag.ts",
+    "sha256": "d0afa2b2ecf829d9e05185f463b2839716ba4b8869fa2dc59344fd3d940051c3"
+  },
+  {
+    "path": "src/lib/handelselogg-context.ts",
+    "sha256": "2b5b23a0b6cb0bccfdecea42bf2ec5e2fc7e8608120c7e8c95de927c71307a92"
+  },
+  {
+    "path": "src/lib/handelselogg-regler.test.ts",
+    "sha256": "29c2dcc1d5c8f9979c9e32c204563872c0c30b4add9f244e104070cca971a72d"
+  },
+  {
+    "path": "src/lib/handelselogg-regler.ts",
+    "sha256": "9c56fea2ede682fbe83fc015fab03f9535fb7f8b074c19daadc11b04eac6f7f7"
+  },
+  {
+    "path": "src/lib/handelselogg-sakerhet.test.ts",
+    "sha256": "5178a4c03b09459247dc97e16b84c15c6f763fe6457773ca398b64a61108bd0e"
+  },
+  {
+    "path": "src/lib/handelselogg.middleware.ts",
+    "sha256": "a73224bb04d39392c4e1e3a083487aa6820cc13e9941930a2fbc95b72faaa2c4"
+  },
+  {
+    "path": "src/lib/handelselogg.server.ts",
+    "sha256": "14b590949ac93dfd3cdf32e3695d291493fa94a1bbeff7200c720195213e98ea"
+  },
+  {
+    "path": "src/lib/handelselogg.ts",
+    "sha256": "df5d816d040fc2ff450e2f3383d245bb0514c71a6bc86d319f7d484e837bbfe1"
+  },
+  {
+    "path": "src/lib/hem-insikter.ts",
+    "sha256": "188ec12a4cace6a757a8a2d2cf23ab12debb9beec4c40e222c82d948002b31f0"
+  },
+  {
+    "path": "src/lib/hjalptexter.ts",
+    "sha256": "34651295a00e958d8eb6e99a5fd0b341b2fd72b4776689258e7dbbb6b3595520"
+  },
+  {
+    "path": "src/lib/ik-arsavslut.functions.ts",
+    "sha256": "2194687f3c587c92f7848d96c4720df48220817411c76d20438078bf80e43a03"
+  },
+  {
+    "path": "src/lib/ik-arsavslut.ts",
+    "sha256": "eaedd3e0285571e00786aa0209de11ac2450245b1808d2853ece856ea1ffe5ea"
+  },
+  {
+    "path": "src/lib/ik-atgard-overforing.ts",
+    "sha256": "58cb8ca347903ff15e28e1093d38437bd543ac47a7161bf9daa9c0b6339ead82"
+  },
+  {
+    "path": "src/lib/ik-filmer.ts",
+    "sha256": "e75bd0e24cf0b0b51fac6474401b1eff60ef1e2111531ab45597df131fe3f3fc"
+  },
+  {
+    "path": "src/lib/ik-process.ts",
+    "sha256": "4113aa375b7f9a91e621789c15764012f1f14c117b777768c58dad5db4ff7289"
+  },
+  {
+    "path": "src/lib/ik-risk-overforing.ts",
+    "sha256": "5e9f7a0ef704ee68ab7cdd1a8823c657cc8e427ae06778d7cbdd720b95094f72"
+  },
+  {
+    "path": "src/lib/ikp-beredning.test.ts",
+    "sha256": "0dc3efd5df10c548dc959f691e70c9b96744b774fa59bbb05b73492faec04923"
+  },
+  {
+    "path": "src/lib/ikp-beredning.ts",
+    "sha256": "92fa5ae0ebc486b4dc5803904dc12c0e92e15e1c88a0c1f3dfe149e5298b213d"
+  },
+  {
+    "path": "src/lib/impersonation.tsx",
+    "sha256": "7d3149e402f606ea0e86ffdcf994856a6cf1b8245e4e82c4b5066d873d600f41"
+  },
+  {
+    "path": "src/lib/internkontroll-word.ts",
+    "sha256": "886847f44ad1d08354a90b172c2da56d3863827a319c88363a5beb9075e674fd"
+  },
+  {
+    "path": "src/lib/internkontroll.ts",
+    "sha256": "f22409d79b3754b4851c6097f3e5f115a5bba5c69aa772979a9c8606d4f0fdf4"
+  },
+  {
+    "path": "src/lib/kaptenen-data.server.ts",
+    "sha256": "a25022602b9ac6e031eb5f8caae0d7a8b33ea85840bd301873fcf68520f116e8"
+  },
+  {
+    "path": "src/lib/kaptenen-malkoll.functions.ts",
+    "sha256": "a08cbcb11880c313083b5434f6fee1bbd804ac3c330774b993cd9e7ceff1d237"
+  },
+  {
+    "path": "src/lib/kaptenen-styrning.functions.ts",
+    "sha256": "360c039c486011ba2041fda76212dfee176f8395d2db840679533c096f3208b8"
+  },
+  {
+    "path": "src/lib/klimatkoppling.ts",
+    "sha256": "5bbe1a801c2f844ee1b1baa2d9f06a0f155c625c4d4c892dd72060cc87d1c72e"
+  },
+  {
+    "path": "src/lib/kontrollbehorighet.test.sql",
+    "sha256": "cf859f6c7524caa80879e04a9835f691f0123d0dc2404b68155e63576fcbaf30"
+  },
+  {
+    "path": "src/lib/kontrollforslag.functions.ts",
+    "sha256": "17d1d3eb3143262247a2ff0b737354964eb833c4a3148170e5a7bdcd1db44a5d"
+  },
+  {
+    "path": "src/lib/kontrollforslag.server.ts",
+    "sha256": "2d6d8737d66b312c6fcd4d0ccf4d1397da193c8bb900ad489963b4991624ecd6"
+  },
+  {
+    "path": "src/lib/kontrollforslag.test.ts",
+    "sha256": "f1ee5b2044f9ef09b20a199c81d46fee5ad060377bf820cac26b1fd024c482d2"
+  },
+  {
+    "path": "src/lib/kontrollforslag.ts",
+    "sha256": "208c2d0d8b3c8f16c08784e0dcfe5431ea586fcaf49e3fe0cdf4e8317885204f"
+  },
+  {
+    "path": "src/lib/kontrollutkast.test.ts",
+    "sha256": "28b98d9a7ac69f579189f52b7eaf0f9999d8e488a56ff0c9dc67bcd77293a819"
+  },
+  {
+    "path": "src/lib/kontrollutkast.ts",
+    "sha256": "6ba5f1ef5587c902d6901eac017884203c005e5fb883b1492d53336331878715"
+  },
+  {
+    "path": "src/lib/kundenkat.functions.ts",
+    "sha256": "0d5ef0ecd5c5619426e986677f124212c201984549a246d582146e1da18397b6"
+  },
+  {
+    "path": "src/lib/kundenkat.server.ts",
+    "sha256": "20aa07c450545b7029daa55d03b4379a61e0c1abf9c9dd781398e297d76c0381"
+  },
+  {
+    "path": "src/lib/lovable-error-reporting.ts",
+    "sha256": "ffa836b7d6e1432fa7f429f2c2237268b837dee2ed941073b19d8804ee894ed6"
+  },
+  {
+    "path": "src/lib/mal-kopiera.functions.ts",
+    "sha256": "f2a82c717a50a4c10a50ab1bcc46a60d8fdb6bf26716042f59e5e2d8393f4584"
+  },
+  {
+    "path": "src/lib/mal-redigering.test.ts",
+    "sha256": "8d62e55e095e2d97d3f1477470a2202f7061af1043af78680db6e1eaee0c9552"
+  },
+  {
+    "path": "src/lib/mal-redigering.ts",
+    "sha256": "d35b2c0dde7a5027936a4ae017c9598ac691292cacdaa14707c24f8065a6836a"
+  },
+  {
+    "path": "src/lib/malfeedback-utkast.test.ts",
+    "sha256": "0cc28475ffac14fe32474b847eba5145afece7bede7a414cf2de337c3fab8d19"
+  },
+  {
+    "path": "src/lib/malfeedback-utkast.ts",
+    "sha256": "c59e8252e974dc267c62350830b51d34b570470760cfa7f30f7b9cba8c1a3059"
+  },
+  {
+    "path": "src/lib/malformuleringsforslag.functions.ts",
+    "sha256": "d18390ea8279b90037732486f4a5023808af58a355eca18c5c39c3e451b52032"
+  },
+  {
+    "path": "src/lib/malformuleringsforslag.test.ts",
+    "sha256": "39539188838fcb60d1626cee8238bbecd46d6a90a40da360fd42f6a28799742b"
+  },
+  {
+    "path": "src/lib/malformuleringsforslag.ts",
+    "sha256": "f99b87be9a9501581e7f114c143cf975ea18ef38aa1a6f456fa035a76c44ba54"
+  },
+  {
+    "path": "src/lib/malhelhet-export.ts",
+    "sha256": "1fcad1ad1123b5aab9f37e364670470ead7d45a388312a42b6e3689c94db137e"
+  },
+  {
+    "path": "src/lib/malhelhet.functions.ts",
+    "sha256": "4e884b054b8eb68d024bce362bf3b43d81f8e21ff795cdd4202bad91f58331b7"
+  },
+  {
+    "path": "src/lib/malhelhet.server.ts",
+    "sha256": "8cf7cada3d535ab83c5d2479c518ef8a22fb6e22a4236ec73819fc4244dd54e4"
+  },
+  {
+    "path": "src/lib/malhelhet.test.ts",
+    "sha256": "95f0f668f10252adcaba708ad7c9e20fbfcc03ee8c84a30d681fdbab2edd495e"
+  },
+  {
+    "path": "src/lib/malhelhet.ts",
+    "sha256": "41a3d9473aacc7590e4ea8cf9e1592971fc78a420f7fb65a6f8d415bc7e4263b"
+  },
+  {
+    "path": "src/lib/malinnehall.test.ts",
+    "sha256": "81ebae573252751344d158074f82a1a13b1b064ba1dea615d4ac4a83212d6da4"
+  },
+  {
+    "path": "src/lib/malinnehall.ts",
+    "sha256": "844b078c9cd7cf23a9a6c75049b74aea6b27474bcd7f54d86b42eda59c9a3459"
+  },
+  {
+    "path": "src/lib/malverkstad-borttagning.test.ts",
+    "sha256": "3d336a057068dd1bc3abd6af20de975c4b38c6290a887958ef4eb1b05fddd332"
+  },
+  {
+    "path": "src/lib/malverkstad-borttagning.ts",
+    "sha256": "397b43464af59f26bdebd7e7e455d1af491e424b9d0e0d61e7ede6625a0cd011"
+  },
+  {
+    "path": "src/lib/malverkstad-decimaltal.test.sql",
+    "sha256": "2498e8b927766c61ad01f8bc6c1dfe33e428d7c1439584b3ab043c75329491c1"
+  },
+  {
+    "path": "src/lib/malverkstad-ingang.test.ts",
+    "sha256": "2a83f66b2d0a25e9a9d0de5b281676b010cb1cfe8c9b1298b67f4a40c28e5c30"
+  },
+  {
+    "path": "src/lib/malverkstad-ingang.ts",
+    "sha256": "d1a35dc49504452700d8e390980d9a42a449393ded3668a113ae0b9e53635148"
+  },
+  {
+    "path": "src/lib/malverkstan.functions.ts",
+    "sha256": "1e73e8fb50c65fbd5ae97fcd308bec7b842f2d067d8c39e9b010569323b10132"
+  },
+  {
+    "path": "src/lib/malverkstan.ts",
+    "sha256": "2efe58a006ca2c8998964e6ab348493d39da9f6d7e9604fd899afd519e6d2100"
+  },
+  {
+    "path": "src/lib/matt-perioder.ts",
+    "sha256": "4ea40419e36c0352fd95e39c0369ee3a248820d027c6da23cf24c6780217b2d0"
+  },
+  {
+    "path": "src/lib/meny-context.tsx",
+    "sha256": "4a18f458454da7c6b312409ece9b5da810324d1611e0ec23bb4b69fc174560f2"
+  },
+  {
+    "path": "src/lib/notis-borttagning.test.sql",
+    "sha256": "064a90aa872a490a0c65ae7d3f873b8cb2b2d29f15087d323eee996878346496"
+  },
+  {
+    "path": "src/lib/notis-malsvar.test.sql",
+    "sha256": "c80a41fb384ecaa902723abb0be60c2cbe96ae8d95dc24d0ab89f60566347668"
+  },
+  {
+    "path": "src/lib/notis-mejl.functions.ts",
+    "sha256": "c4f20798fe5a2ee2c0f83ed0c42ff23630a12fade0a5a1124f37a3f9d3af6a7f"
+  },
+  {
+    "path": "src/lib/notis-mejl.server.test.ts",
+    "sha256": "64c2960bc729b1fe8eefe7c4df66328a2bb55604981d79264ad1f9298310c00c"
+  },
+  {
+    "path": "src/lib/notis-mejl.server.ts",
+    "sha256": "cbabe232a9a9cf1d1af35573a3b414fe64424274e070ac74f46048964114e572"
+  },
+  {
+    "path": "src/lib/notis-preferenser.functions.ts",
+    "sha256": "76219ccb5e4d813a422e6ea10542eea959f3621a56248db96bf6262482d1f44b"
+  },
+  {
+    "path": "src/lib/notis-preferenser.test.ts",
+    "sha256": "7847a62e9cbac778ab1d49e8531d2c2c83b153b8094ac6f810410e4bf9843255"
+  },
+  {
+    "path": "src/lib/notis-preferenser.ts",
+    "sha256": "9445b4c1bf1630c333fe61adde7310fefd4fe970ce745f0f51f5a59387c72d4c"
+  },
+  {
+    "path": "src/lib/notis-regler.test.ts",
+    "sha256": "ae7e1056f2630754c804cad5d5272a60b64dee4bc4dc32f9fd31b19fd78c29a5"
+  },
+  {
+    "path": "src/lib/notis-regler.ts",
+    "sha256": "3b3c6de366e2f3c92107b4e4afec38fbd7eebb97ec62e50a88b387eb29485980"
+  },
+  {
+    "path": "src/lib/omradesunderlag.server.ts",
+    "sha256": "258e73b1cfc86838e2c3fc184ace26b49aae05bf13608392dc4a30931871f085"
+  },
+  {
+    "path": "src/lib/onboarding.ts",
+    "sha256": "98de621e2aafec1491466b919bf5d6673d8f135b893467a89f95875b807beb9f"
+  },
+  {
+    "path": "src/lib/org-dokument.ts",
+    "sha256": "d83abd1145e1be031e8e74bad85aca91a303fe6535f7a4462456b3132a7f6345"
+  },
+  {
+    "path": "src/lib/org-tree.ts",
+    "sha256": "7564c9ad443ebc321d6a5423e26e497af26c8c620defc7fa53c2f037e530222a"
+  },
+  {
+    "path": "src/lib/pipen-regler.test.ts",
+    "sha256": "716db1fed96cdc31deaaedd9dfe92c7ec88c2ba112e75bb736ec679b2ced1316"
+  },
+  {
+    "path": "src/lib/pipen-regler.ts",
+    "sha256": "63b8f1c6a91361ef88e54c065014ecdb1577d9b797639cd0ba2237f916262d62"
+  },
+  {
+    "path": "src/lib/rapport-analys.ts",
+    "sha256": "1415fe5b896c8a4a036ff783ab8a031b3d6d56575cdd54d6a984e023bec1b01a"
+  },
+  {
+    "path": "src/lib/rapport-arkiv.ts",
+    "sha256": "a68109ab3726f828da9e13a3716138170a7324ed394e0952c3e5cbad028af6d2"
+  },
+  {
+    "path": "src/lib/rapport-mall.ts",
+    "sha256": "55dd7cd52cabe15a0d5ab93c7e4b4aaa0c17a4a1eb53d60dcf3d564328870f22"
+  },
+  {
+    "path": "src/lib/rapport-word.ts",
+    "sha256": "9ed360e5a108d0eae9a8dedf63468bc868a53d2df5b5d16cba5cf6c55b4d79b1"
+  },
+  {
+    "path": "src/lib/rik-text-word.ts",
+    "sha256": "a8f44c8bea21f73498a99963e435cf6ab47284e13540b0edfd33e1be0deccd4d"
+  },
+  {
+    "path": "src/lib/rik-text.test.ts",
+    "sha256": "826f2c9bab31e7924e0c112187b5adea72282ec09173c91ccd0a79ea87c42e09"
+  },
+  {
+    "path": "src/lib/rik-text.ts",
+    "sha256": "b7bec07f35ef9acfe5e71a350eaade9e7e9d27e2db2edb50b7b902cbed82c40e"
+  },
+  {
+    "path": "src/lib/risk-malkoppling.ts",
+    "sha256": "02b4f411b003434574e85d8cd6d55f77a5894e6cabfcc61f5f97a8948a1b55b3"
+  },
+  {
+    "path": "src/lib/riskbedomning.functions.ts",
+    "sha256": "f89ac7b8fa3c1cbd137adc4cf543614b90329f409d7c15dee113e2cb71997a84"
+  },
+  {
+    "path": "src/lib/riskbedomning.server.ts",
+    "sha256": "6f75a05e3a3acf30d675c3472e2a8beea58465d78bb7f23a0e321d44266bb637"
+  },
+  {
+    "path": "src/lib/riskbedomning.test.ts",
+    "sha256": "3559c74936534ee452094d3d5f939c75f72972f9ccefadf7fe225f661c6de1dd"
+  },
+  {
+    "path": "src/lib/riskbedomning.ts",
+    "sha256": "8551ccd8a720acef554cc29d66aa82cce1dc84a1b9e53bcd717bfc95ca13cd11"
+  },
+  {
+    "path": "src/lib/riskhantering.test.ts",
+    "sha256": "e01894be868b9dbf4177ee8166bcfcce46edda1e80d5f44983ac9e8e331dd7a1"
+  },
+  {
+    "path": "src/lib/riskhantering.ts",
+    "sha256": "9c763b0517c1b7825070364221429eeb78f47f076da2040e949d97c3705bb99c"
+  },
+  {
+    "path": "src/lib/riskinventering.ts",
+    "sha256": "fcb6cec7b0348b22fc0f779daa97789104417035440094912a22c43cd7b52466"
+  },
+  {
+    "path": "src/lib/riskmalforslag.functions.ts",
+    "sha256": "318afdfc7d0e7acac659db112007704e319335d6eba4b9e2d6f6d3c8cf1b7abd"
+  },
+  {
+    "path": "src/lib/riskmalforslag.server.ts",
+    "sha256": "d1e40d93f5ce985eff8fb09c8d5281a1972074f240d0b7f8f7ba1a9941735f42"
+  },
+  {
+    "path": "src/lib/riskmalforslag.test.ts",
+    "sha256": "f5eaffe26bed5f6a5a5ec8c540df7eff8697f33433a7e1a2dd103c42a7d6fcac"
+  },
+  {
+    "path": "src/lib/riskmalforslag.ts",
+    "sha256": "3d6771e2b9a7c460874dfacfcdf6db3dea1916f5392840373ac474dd92458d33"
+  },
+  {
+    "path": "src/lib/riskomraden.ts",
+    "sha256": "61a6a13e2f7513af133a2963b42aaf79f14106a5e6c484d709e29ec18f1d59f5"
+  },
+  {
+    "path": "src/lib/riskrapport-word.ts",
+    "sha256": "5fe7351c537eb0f495810865507d3fc612d18ae07cbb20e65f3f4ec820d5e7a8"
+  },
+  {
+    "path": "src/lib/riskrapport.test.ts",
+    "sha256": "5557e0c64c5e43d3a4ad4cc1541aac20e778bfb0ffdb0f0139a7843d53ab2e08"
+  },
+  {
+    "path": "src/lib/riskrapport.ts",
+    "sha256": "43254ceb97d1f8aea7b3f67df152ab63a881f41a9ce8b185dd5596644eff6250"
+  },
+  {
+    "path": "src/lib/riskskala.test.ts",
+    "sha256": "882b618edb5ebbfcc99c859a4dffa8f8111f3ebe5bc8a2997d34bbb0a02769d9"
+  },
+  {
+    "path": "src/lib/riskunderlag.test.ts",
+    "sha256": "7f856df2be93a84e0d7951589a64deeff9ed87589eaae576c78aaca40fda575c"
+  },
+  {
+    "path": "src/lib/riskunderlag.ts",
+    "sha256": "8c0fcaf65e0b7db738f8c1a9ada082414a29c031a0c9425e21fc67dcba122dea"
+  },
+  {
+    "path": "src/lib/scope-context.tsx",
+    "sha256": "783624ec95144749d256fe5178f81a6e79750bbb3e79de71b2ee2195f67ea55e"
+  },
+  {
+    "path": "src/lib/scope-start.test.ts",
+    "sha256": "5400ae2ce41d19a22180e622a83d214fe706167d274f8e5bb43bf873869e7cef"
+  },
+  {
+    "path": "src/lib/scope-start.ts",
+    "sha256": "fda6c31d4f554c3adaae35172bccce0a50dab945d6e9cf992a83f7eb10b83731"
+  },
+  {
+    "path": "src/lib/sifferformat.test.ts",
+    "sha256": "17e0767f417032c6bdaf1d9d4736fc81b714db046fe36806094b534f9a0e8ed7"
+  },
+  {
+    "path": "src/lib/sifferformat.ts",
+    "sha256": "2ae51e6c96c697666bc92537c0336f35022ebc02b0bea289eebd5d38588ebdd0"
+  },
+  {
+    "path": "src/lib/spara-fil.test.ts",
+    "sha256": "e5b6fa4fa48b4d7a502ad15f5776430f2af355041fdd4bbdd6eb2fe464f1734b"
+  },
+  {
+    "path": "src/lib/spara-fil.ts",
+    "sha256": "d7df505c3490177f3a7d970e5810a4db3881c0c209fb5e615a1056c420faf877"
+  },
+  {
+    "path": "src/lib/styrande-dokument.ts",
+    "sha256": "f5efc77d249b820a7669bbc1b2edba14296678aa139c2dbe52f34000b53b532b"
+  },
+  {
+    "path": "src/lib/styrande-underlag.server.ts",
+    "sha256": "a6c7790d03514fa7e823147ef53eddbc9f654d9452b440d608555ff81f30bd78"
+  },
+  {
+    "path": "src/lib/styrkedjan-export.ts",
+    "sha256": "0e079b43e17cb03d22efb2f570eea9ec81fc7cf79441cd1e213f80e07cc7aa21"
+  },
+  {
+    "path": "src/lib/survey.functions.ts",
+    "sha256": "da39505e9c85d760b1615ad129d354be21f6a445c3db0cb243e2646eafc81da7"
+  },
+  {
+    "path": "src/lib/systemdokument.ts",
+    "sha256": "1909055c2c419e73f48282d1d2b239e2795812eaf55fead80f9c131099554b8c"
+  },
+  {
+    "path": "src/lib/team-invite.functions.ts",
+    "sha256": "d102ce4342d064c68db24337082394c420379e15cbac545fffcda540abf25a5f"
+  },
+  {
+    "path": "src/lib/test-anvandare.ts",
+    "sha256": "20d44a3d645d8cb17dca4b6c8f3a14798ce9517d6d7e1ece66aff4f9fb02842c"
+  },
+  {
+    "path": "src/lib/tillbaka.test.ts",
+    "sha256": "ace8e2a74b988c8102fdfced4771740dd79ece59f6f6fa7559d06e5c5ce6b38e"
+  },
+  {
+    "path": "src/lib/tillbaka.ts",
+    "sha256": "d24ee10697a251ee4dd93aabf76acfac4d941d61fd63f676ecec4bcf88d713d2"
+  },
+  {
+    "path": "src/lib/types.ts",
+    "sha256": "f3f21344bea095dc55c1a87818bd314e149fd25ab9b882bd4821513484da0e43"
+  },
+  {
+    "path": "src/lib/uppgifter.ts",
+    "sha256": "4b8db86a1aac50bd61f9e7df765e56622b1d9e3c296dd94a5415d5dca4774bce"
+  },
+  {
+    "path": "src/lib/utils.ts",
+    "sha256": "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+  },
+  {
+    "path": "src/lib/verksamhetsar.ts",
+    "sha256": "6140b8d0056e025f421ffe766a03eee5c275ed9a10e78722ab25c52b871e07fb"
+  },
+  {
+    "path": "src/lib/verkstadsunderlag-export.test.ts",
+    "sha256": "de0734914981af2d85a5ef8734e449f2c897197ab771ebfc89454f8708841ae5"
+  },
+  {
+    "path": "src/lib/verkstadsunderlag-export.ts",
+    "sha256": "05c2ce9f9790fe24b3a3fe1d2137e88d86f82929f63cf9b9fad82ed346ab7f07"
+  },
+  {
+    "path": "src/lib/verkstan-export.server.test.ts",
+    "sha256": "154f95594e43a642819109a6e9676b652477d96453ba67363d8b1e03b826e08e"
+  },
+  {
+    "path": "src/lib/verkstan-export.server.ts",
+    "sha256": "b93c17820db6ec36f91ff6ef25e6c9614ce34c9e8d50ab6ac8c46a7584ff6fb1"
+  },
+  {
+    "path": "src/router.tsx",
+    "sha256": "72b68964d3f55ba4f7dcf2a04aad9d97d7c61fabad13aec1d298f1e39ee59fcc"
+  },
+  {
+    "path": "src/routes/README.md",
+    "sha256": "5c8187dbe79dac7a3c494f2600585508f5d15e75f04f21ea364d0de14de10575"
+  },
+  {
+    "path": "src/routes/__root.tsx",
+    "sha256": "6a229ec86ad7f305b4ea6e6e2f783d4c4e005fb284091f8bc55ab1b70f6b3f7f"
+  },
+  {
+    "path": "src/routes/_authenticated/administration.anvandare.tsx",
+    "sha256": "1947b76417feae322bc599fae7a1239b8f9c167e67ac13da542516ff9462f57d"
+  },
+  {
+    "path": "src/routes/_authenticated/administration.arsskifte.tsx",
+    "sha256": "7b012809c24348e2cbb05d2a97b927450611980a070ca5278f9b0b51ceba2805"
+  },
+  {
+    "path": "src/routes/_authenticated/administration.deadlines.tsx",
+    "sha256": "c08c0ffbea6e447d17cd45dce2c1f794525829a036690a27584e786610bf600f"
+  },
+  {
+    "path": "src/routes/_authenticated/administration.dokument.tsx",
+    "sha256": "9fd5b0457fe4946c581a07f5387549370892b4efbae242e4d15d423d23d76ff1"
+  },
+  {
+    "path": "src/routes/_authenticated/administration.hallbarhet.tsx",
+    "sha256": "01ed86022cbc9ef22222788d90f10fbf069cfb86a1eb2140c896b22355d78174"
+  },
+  {
+    "path": "src/routes/_authenticated/administration.handelselogg.tsx",
+    "sha256": "ccfcaf71aedf6e3fe1f7569d630d3d10f02578f3c65e635a41f5f902fbd285ca"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplan.affarsmal.tsx",
+    "sha256": "0e242972e3814b94c8f4bc8d4b7b51e49b1b3b762968eb24fbb8d8cdbb4f27d7"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplan.granskning.$malId.tsx",
+    "sha256": "c48de643653cc77c51907398f995814dc9a906d48285248c7b09035ae9bf0457"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplan.granskning.dialog.tsx",
+    "sha256": "daa7096f3550cd96d455a975e14c479cc8f51708c534351d75482e3509f09de2"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplan.granskning.enhet.$enhetId.tsx",
+    "sha256": "afab82bab357f49b8d5c5de7e998ae3e30cb8053f59ee20c1eb688473635591c"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplan.granskning.helhetsbild.tsx",
+    "sha256": "7cbbb85e380c7e1175cce5f0c73c8a496e9d451d38eab439074bb1fd2730e99e"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplan.granskning.index.tsx",
+    "sha256": "51c178416de5b1ea04935a6a84cc50d6d464936f199c606fb95461f38c989054"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplan.granskning.lista.tsx",
+    "sha256": "70fb0d4c96b709ab8a8bd950befb8e2f78d0a11e7cc1f29ee952043b53a56873"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplan.granskning.tsx",
+    "sha256": "232264de3bddc71edda71dfbed9acf0581b02762cb9079ceee18cdcf981312ea"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplan.import.tsx",
+    "sha256": "947dc0f4db2c87054165a8fb6dc31c9be8d3fba4021b8d84e077e5cfe6cf612a"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplan.index.tsx",
+    "sha256": "4e7c1c76df2cf5ea031af06c63db5cc3bb31ec2e8d7675e2174d7dbb8a57b955"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplan.malomraden.tsx",
+    "sha256": "5762fb331e624711bf3f1d065071b7faf6d2620096e7f9372ee289fbb1643445"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplan.tsx",
+    "sha256": "3a9a90295db1ad9296da1606405d6a8fec9d0010136d06b2d83a21c329147742"
+  },
+  {
+    "path": "src/routes/_authenticated/affarsplansmal.tsx",
+    "sha256": "3b47b64b9191bb74cc268e2c575bbc64f69cd6a13917a901d09ca15e98d91949"
+  },
+  {
+    "path": "src/routes/_authenticated/arkiv.tsx",
+    "sha256": "ecbd58e5da7271992a22759bdfe69e12f5e55742d46230684d38ce9eee5de77a"
+  },
+  {
+    "path": "src/routes/_authenticated/do-board.tsx",
+    "sha256": "b3a37515b7952ecfcdae4844649afeeb6b3adf3725803a92e1b52fcf23ea4f6f"
+  },
+  {
+    "path": "src/routes/_authenticated/granskning.tsx",
+    "sha256": "dfad17ea1bf2d8f5b77408e90a50482b3d91b7bb4402cc439811996c73502578"
+  },
+  {
+    "path": "src/routes/_authenticated/hallbarhet.index.tsx",
+    "sha256": "c6a5c18302b8369a2f000e914da851c8030f831d360c6e74eb8a7a15b34cb016"
+  },
+  {
+    "path": "src/routes/_authenticated/hallbarhet.mal.tsx",
+    "sha256": "48941d6a8a559f77693d6e43a98a1856a071b1a85f67c09c88359409826db66d"
+  },
+  {
+    "path": "src/routes/_authenticated/hallbarhet.uppfoljning.tsx",
+    "sha256": "fec8aaa05c1075b4b6d691b22c0244fe4bfefc749b39cc6f92708a9574fe3e0d"
+  },
+  {
+    "path": "src/routes/_authenticated/hem.tsx",
+    "sha256": "d77fc8836ffcf73bd32a18c2590df48f36ca3b20f2b555d4f1124eeedf770d49"
+  },
+  {
+    "path": "src/routes/_authenticated/installningar.tsx",
+    "sha256": "73dcdb148ee7b66121e4b91da4b151518d6c2ee2f20c4f696a01cd228a51b108"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.arsavslut.tsx",
+    "sha256": "13d2ba49e96f246a3e0e13149bd648c9a913b9499230d6ae816f11cfe94ae891"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.arsprocessen.tsx",
+    "sha256": "7fae3f8173bed82ce54e5b4423680041f0bfb9af974c259aa7ae7d1c43c6071a"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.atgarder.tsx",
+    "sha256": "8612ebece921375ee6d9e29792a3d69a24c6c511f7879d00ca9dbbfcc8bfbca4"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.beredning.tsx",
+    "sha256": "599faea2df1708506fe80f69f54fd3c6562ea84570d4928ac6d8b23bda8bbf2a"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.enhetsvy.tsx",
+    "sha256": "e487bd5ff5dd2b26ed5611d6bc97662c9f5df917943602849366d4932f359eb6"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.foljupp.tsx",
+    "sha256": "d7c2ea8f811766df42902160b6df87797c2386ddfe34edbdef9860e45ec2dbf9"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.index.tsx",
+    "sha256": "e9f23e5ff6fed4bbac35beafe91a52399b509c79599555b3ec67ebbd832b92e1"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.koncern.tsx",
+    "sha256": "b2841d32c87b8e831c30940621c5d0b115b6a77551aa5cb1a18ac8c6b691e5de"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.kontroll.$kmId.tsx",
+    "sha256": "d66fb848806e66df43ce103e0abb7f204ace9f68f429c43eb7ad110d039bb9fe"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.kontrollmoment.tsx",
+    "sha256": "9a80b02c4c4b313bcac0f81d1cd894f2276b9f4737b4f7262e714633e50fe6ce"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.laget.tsx",
+    "sha256": "48aa195a82a73ac1fd721ba27ce5127bd7e8b091b0b0a5601f376136ccfa0129"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.plan.$planId.tsx",
+    "sha256": "25ec9012020d4efafc9fe83e656d26aeaaf1a035a8f690f2d8357e5252c09882"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.planer.tsx",
+    "sha256": "6cebcab56225251995dab463863693f5899a20925459bffdfb0e2936debd2765"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.risk.$riskId.tsx",
+    "sha256": "ebf4114eaada23355c40f1074a3a6c265737076efe0a4dabe123f63f9c9a3687"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.risk.ny.tsx",
+    "sha256": "26699854a5738737e91297b556e313450f11c5dc0687bc5bf3f6f9f544256ba1"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.riskanalys.tsx",
+    "sha256": "b623d479bec85ed64a990efea110cfdd32256cf5f330d5cf3910584e6179e19b"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.riskinventering.guide.tsx",
+    "sha256": "e9d794fbe412dda786fa74c9d661327ec5abf26d0b632cb01a7c2a33399e7bb7"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.riskinventering.index.tsx",
+    "sha256": "a68319f8e1c19a35e46e82890162e79e88101e7306adadf55ccecb8b4a09c5f7"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.status.tsx",
+    "sha256": "4791f9a2011ee25fadae748148d32a0c82553b8be28f715d5b0f9460a59e7baa"
+  },
+  {
+    "path": "src/routes/_authenticated/intern-kontroll.tsx",
+    "sha256": "3c8aacf408ef9887cda5481c8cf2aa5884e9663a8033f7ee644e0811bce33fe3"
+  },
+  {
+    "path": "src/routes/_authenticated/kom-igang.tsx",
+    "sha256": "54e28867183fd43535101ebab3016113e34d2a61ee5f6b13fbbfb9fc9c5f1abe"
+  },
+  {
+    "path": "src/routes/_authenticated/lanseringsstatus.tsx",
+    "sha256": "9f50ae31937dd3c27e0c086de7991e027069b7aaacca1d9633460c12a9664ecb"
+  },
+  {
+    "path": "src/routes/_authenticated/mal.$malId.redigera.tsx",
+    "sha256": "9358dd95fc55f7988334742b29ccdab21d4e0df7dcde8761e9b46c96ad1b4cfb"
+  },
+  {
+    "path": "src/routes/_authenticated/mal.$malId.tsx",
+    "sha256": "4a46e51908a725686ae235503a9ecc667b125f81eed782f8f0df024eb25da3f7"
+  },
+  {
+    "path": "src/routes/_authenticated/mal.index.tsx",
+    "sha256": "583d09eba4f5d5321d1967b2bb9b5c4afcf40c720bdfa0cd73f7ec1459ce8bb7"
+  },
+  {
+    "path": "src/routes/_authenticated/mal.ny.tsx",
+    "sha256": "c4b451b46e483e8226be59a2a87f8c408c6e976087eef34c7584cbb88cb6f91c"
+  },
+  {
+    "path": "src/routes/_authenticated/mal.redigera.$malId.tsx",
+    "sha256": "81d4c821ecfe144221b3d5e8b2f87057501df0d5cff2a8eba6bb22c754ec332d"
+  },
+  {
+    "path": "src/routes/_authenticated/malverkstan.$sessionId.tsx",
+    "sha256": "b80cf311c985ddf9f7f25e25ea55bd4dc6424a5521b0d0eee511620f453993fe"
+  },
+  {
+    "path": "src/routes/_authenticated/malverkstan.index.tsx",
+    "sha256": "4c248e05bb697dcd731d56231d508e24eba34a8e1b5230c5dae19b895b438f09"
+  },
+  {
+    "path": "src/routes/_authenticated/mina-notiser.tsx",
+    "sha256": "9b286d12ee694a711108ddb71fa7ec1fd812c75cc24b760d4bfc154e9ea07730"
+  },
+  {
+    "path": "src/routes/_authenticated/mina-uppgifter.tsx",
+    "sha256": "cdb587c4e49166318df433cb7ed2b3800c3c3189cbfd6bec943eb7fc1fa7ebf5"
+  },
+  {
+    "path": "src/routes/_authenticated/mitt-team.tsx",
+    "sha256": "d2c2cdfd16f5edf0e9be2cce13ba91b68cacbb5847ac6d7d2fa23950177e31ce"
+  },
+  {
+    "path": "src/routes/_authenticated/nyckeltal.$mattId.tsx",
+    "sha256": "8a721fde0de67831702a77c1f825fd41f1bdc547f94f88d907d6d65f2fe408e4"
+  },
+  {
+    "path": "src/routes/_authenticated/om.$omrade.tsx",
+    "sha256": "356f615c638fec757a9d8f88b71f779b467653fd92b24072a5c5ca83dbf80301"
+  },
+  {
+    "path": "src/routes/_authenticated/organisation.tsx",
+    "sha256": "2b01bf64d86c42bd76c4fe401d3c9f30ca31a900bac914293b3295cd0efe72bd"
+  },
+  {
+    "path": "src/routes/_authenticated/oversikt.tsx",
+    "sha256": "8b84698136ac9e0587ea2ed6cf8995c274e48b70be7c77817d8ea17aadb311e2"
+  },
+  {
+    "path": "src/routes/_authenticated/rapport.tsx",
+    "sha256": "59148bba22d8036da431fa29fd8e1b5d7e6be230e0df47296dc5afe1dc4deca7"
+  },
+  {
+    "path": "src/routes/_authenticated/route.tsx",
+    "sha256": "e73aa01d463ba3856d61fd1f8ac35caae7cdb7c38ad5c6084a359e5cc3305b5e"
+  },
+  {
+    "path": "src/routes/_authenticated/styrkedjan.tsx",
+    "sha256": "5fc63671623c717ff92dabccaa5fc27ed04d597ce03e0e37ac027df7b64e6e5d"
+  },
+  {
+    "path": "src/routes/_authenticated/uppfoljning-status.tsx",
+    "sha256": "59c54e842c6df48ec0c4addb949d9d6eabf4f94bed4e0c01423661e60edd78e4"
+  },
+  {
+    "path": "src/routes/_authenticated/uppfoljningar.tsx",
+    "sha256": "aa20be18f301cd6c7d045b93d84f3af54722302d827e25394fcc60a85db57bd0"
+  },
+  {
+    "path": "src/routes/api/kaptenen.ts",
+    "sha256": "a632d6abe4ddafe322c6d9f1b19fee8530fc63142f9649e4564aa1af955052d5"
+  },
+  {
+    "path": "src/routes/api/public/hooks/kundenkat.ts",
+    "sha256": "7547d340082c48fffa52d439c4b75ee892284d5e9df20ff5a0b3308918b2241e"
+  },
+  {
+    "path": "src/routes/api/public/hooks/notiser.ts",
+    "sha256": "f960848746e5a504188cd1c96607609ae5b362cf86e97f055b1aa9bcb2cc1e29"
+  },
+  {
+    "path": "src/routes/api/public/verkstan-export.ts",
+    "sha256": "51d30dab1b4b1d649d0a178157b9ca90bf55e91f246228c879cea7147ea12636"
+  },
+  {
+    "path": "src/routes/auth.tsx",
+    "sha256": "b99436377d4a511f36eca24545c9ef5ec5aecf60bcc5deb4ec7520222eb183a4"
+  },
+  {
+    "path": "src/routes/delta.$sessionId.tsx",
+    "sha256": "9020f260a3460c7abbe063129576ff1fc69a80b166f1f9e51fbaad467b0f3149"
+  },
+  {
+    "path": "src/routes/index.tsx",
+    "sha256": "33e9a75a1ca3411fee33efa0bc6eb9f662698f7b8c42271457f1faeae3e412f5"
+  },
+  {
+    "path": "src/routes/reset-password.tsx",
+    "sha256": "940c815d954e9675b3f9120e46553771bc6f5fa5f30eb0539ba6ce58bf341008"
+  },
+  {
+    "path": "src/server.ts",
+    "sha256": "f0ee683067afee145f81a63a3af76b3d3767e2a1f61f0e82582f8da184ad3ef6"
+  },
+  {
+    "path": "src/start.ts",
+    "sha256": "f9197b73c8f787c9788d0f128e53cb7ea183d148d43ce8a318c360cd5689a393"
+  },
+  {
+    "path": "src/styles.css",
+    "sha256": "b190761515e5d6ac97ff806e4144a537ed9514da909202dff88e7ffc1b68ddfa"
+  },
+  {
+    "path": "src/test/ik-process.test.ts",
+    "sha256": "e4f74cdf3207ba472dc871db0f806fe18a84a7770e60b1bf1bcd533678ddb4c9"
+  },
+  {
+    "path": "src/test/riskinventering.test.ts",
+    "sha256": "1fdb209a19b7d39850b71aa97eb291e39ff9c6df691231587aaecceaceaa692b"
+  },
+  {
+    "path": "supabase/config.toml",
+    "sha256": "89e7062a825bd0f4ff722a40d8dbbf3d9775f7ac47752c6879c85c1bef1c8b41"
+  },
+  {
+    "path": "supabase/migrations/0000_schema.sql",
+    "sha256": "0462ff7f25667865f95a043d7a8f281956cf743a6df920f3c178c6ac1ec50299"
+  },
+  {
+    "path": "supabase/migrations/0001_schema.sql",
+    "sha256": "28d3ebc7e89c4a039f62305f0344486707af50919226483361bcdd1cbf5b40ab"
+  },
+  {
+    "path": "supabase/migrations/0002_schema.sql",
+    "sha256": "9396da6bbf8fbecfbd45a750c4cc25d39222b2a3dd37a96df9e1093e7f544657"
+  },
+  {
+    "path": "supabase/migrations/0003_schema.sql",
+    "sha256": "7567ba1704bed6c76a638be189a6197e457b321299b0b75e633c1324e7e7e286"
+  },
+  {
+    "path": "supabase/migrations/0004_schema.sql",
+    "sha256": "da71a6aa918f8caa3d2fa1f979661e6222456fe73e28ad4367ace8b2b69e90e0"
+  },
+  {
+    "path": "supabase/migrations/0005_schema.sql",
+    "sha256": "4543e2244b9ef0752608f53eca851dee953c04247c64a46cbf7bd76caed94b11"
+  },
+  {
+    "path": "supabase/migrations/0006_schema.sql",
+    "sha256": "5d104a4428b4626e02083ece87f0a512a49bc45e3a16ea1622edfd7cd0b2e461"
+  },
+  {
+    "path": "supabase/migrations/0007_schema.sql",
+    "sha256": "6a92db4aba92a36fcb21326a129590684e8b4c94317b2c4dc2a09f0d2dc7e53f"
+  },
+  {
+    "path": "supabase/migrations/0008_schema.sql",
+    "sha256": "e0fcff979916b1ea6ebeb33862c05ade976485a16b0cfa48e9abb073b2e043cd"
+  },
+  {
+    "path": "supabase/migrations/0009_schema.sql",
+    "sha256": "65d5ec927de0c124ff2d5286f6deca8db6e7e8015a4f39bb4416abeb0b661a7c"
+  },
+  {
+    "path": "supabase/migrations/0010_schema.sql",
+    "sha256": "3dc8bdceb727fb86c73138dd887dcabb36964f1fbdf435b763dd8acf55188801"
+  },
+  {
+    "path": "supabase/migrations/0011_schema.sql",
+    "sha256": "063564e852ce13099f606840347d19ea0c72f83059a6767b5afaa181e3636a7d"
+  },
+  {
+    "path": "supabase/migrations/0012_schema.sql",
+    "sha256": "9e35ee9479bc68c3bf349dcdab8f4f31ef071075b900e1db9d07a41b42b5c502"
+  },
+  {
+    "path": "supabase/migrations/0013_schema.sql",
+    "sha256": "118a5c03a6d0b1fbb3a8ba5154a7bd102b29419c44c161f0c10aa76edacd59d1"
+  },
+  {
+    "path": "supabase/migrations/0014_schema.sql",
+    "sha256": "59d98bdf3df01f91afe90df0e191631eb60ee22a5778665f02e5f8133e06fde9"
+  },
+  {
+    "path": "supabase/migrations/0015_schema.sql",
+    "sha256": "33e178d99e5b927d10711aab3bbb15eaa1609d67d5158fcc3f488ba46aa0a79f"
+  },
+  {
+    "path": "supabase/migrations/0016_schema.sql",
+    "sha256": "755d747be254202b5eafb59a3dc02769bf27a2c6ce6996296ddd02c0b9a7b477"
+  },
+  {
+    "path": "supabase/migrations/0017_schema.sql",
+    "sha256": "60a8f1c82c9151a6ddced48a19ccfcbcc518f902f8f47844e86c4c96c22ddd68"
+  },
+  {
+    "path": "supabase/migrations/0018_schema.sql",
+    "sha256": "f7274d7d918e55b32c79fafef4cde460f38ba1a5d847e59d16a1f7632cf2fd30"
+  },
+  {
+    "path": "supabase/migrations/0019_schema.sql",
+    "sha256": "2260d0846a2bf69a6c9b0e160bf311f28edb5c7d0099b1ac4152f343aff860ff"
+  },
+  {
+    "path": "supabase/migrations/0020_schema.sql",
+    "sha256": "f6feea015f5b0e9c30686712d33cf9283c96949cbb55b747f3bc62a7358cc514"
+  },
+  {
+    "path": "supabase/migrations/0021_schema.sql",
+    "sha256": "4bd671438a098c5ebce689e3c1a3e30b4f1fc65448ef03dc9ef20cbc0c8c54af"
+  },
+  {
+    "path": "supabase/migrations/0022_schema.sql",
+    "sha256": "32859b9fce6837bdabfbc0bb4b1353a574634688e42c7972370f43f1ecf70a5a"
+  },
+  {
+    "path": "supabase/migrations/0023_schema.sql",
+    "sha256": "b0b789e7756e6fda6be50198581b1e83f05c661da05b56e445d9b4d0e9cce45e"
+  },
+  {
+    "path": "supabase/migrations/0024_schema.sql",
+    "sha256": "d7ed011a1d8349764d9e44e941d4c89b783fa08d8611ad804db5e427005fbee4"
+  },
+  {
+    "path": "supabase/migrations/0025_schema.sql",
+    "sha256": "675c3057890fd8ac8a91d6510842d3257a44fb5ad5eef3f5d2eb4e3ddc58d0fe"
+  },
+  {
+    "path": "supabase/migrations/0026_schema.sql",
+    "sha256": "a3ed60e811a097d7d50bf52bcea8e65e50276f233fd3ea78b0e901f2ecc46d57"
+  },
+  {
+    "path": "supabase/migrations/0027_schema.sql",
+    "sha256": "9143a714b03b6bc3ac32ab8e9f1c9c8678a616baa9eb22cfb7a8236bfc1d8059"
+  },
+  {
+    "path": "supabase/migrations/0028_schema.sql",
+    "sha256": "5708f043eb7b4def133008d7b60dafc6401883bc3b35c4ad9e8fa818fab7bbd3"
+  },
+  {
+    "path": "supabase/migrations/0029_schema.sql",
+    "sha256": "424f6cdb17614275cfc024c53bc063bd1c2e6bf27a1a4241f71bd98c44c97f67"
+  },
+  {
+    "path": "supabase/migrations/0030_schema.sql",
+    "sha256": "a04413749f072f114eb2e8315ec0b22d3a7d94bdb13ac58d0bfcc66382800a03"
+  },
+  {
+    "path": "supabase/migrations/0031_schema.sql",
+    "sha256": "752eb7852a4afc431e44cb7de2444d004386ec8b1b8a18d9af617574dcfc2c5e"
+  },
+  {
+    "path": "supabase/migrations/0032_schema.sql",
+    "sha256": "c0f4acab65d6fd49216d255e114d1a8e00e5688afc9ced0bec4b9411c53423e8"
+  },
+  {
+    "path": "supabase/migrations/0033_schema.sql",
+    "sha256": "ac279b3ffa0a765d716ff7bd728a06aa2b09c7ded955ae955a7eb702f7e82508"
+  },
+  {
+    "path": "supabase/migrations/0034_schema.sql",
+    "sha256": "96ac888013a50ae1ad175c2c4c5946d230e6f3f2915fd8fada1310a456d68068"
+  },
+  {
+    "path": "supabase/migrations/0035_schema.sql",
+    "sha256": "1acbc7663b988cc3ee09103b3df78e3ede94278ea3d92f395db34a0be370595b"
+  },
+  {
+    "path": "supabase/migrations/0036_schema.sql",
+    "sha256": "821eeed97345c94313ae0df143f755e2b0414377c9fe3b843906f23273ea7228"
+  },
+  {
+    "path": "supabase/migrations/0037_schema.sql",
+    "sha256": "83aaec9c27d5de6e5f9b56e62da8b839714a3e1698e6ff2b334f2fdfa2b834a2"
+  },
+  {
+    "path": "supabase/migrations/0038_schema.sql",
+    "sha256": "e2c18c99ad0410fef734ebfa489670ff7a16c408fb4753d190b4d6725c0ade2a"
+  },
+  {
+    "path": "supabase/migrations/0039_schema.sql",
+    "sha256": "bb001728b5a9fe0b2ddd507a5b869bce6eb8a281d65e4f4c7ee8b0e7c4423fbc"
+  },
+  {
+    "path": "supabase/migrations/0040_schema.sql",
+    "sha256": "8366b6bfbde1fa2f659a282f0bb47923b2f96ff85be5e3f72b5212d7777d54a2"
+  },
+  {
+    "path": "supabase/migrations/0041_schema.sql",
+    "sha256": "abbc5ddbabd8f25664d09d344849d3836930aca50da51f984a2c5519c61ccb8c"
+  },
+  {
+    "path": "supabase/migrations/0042_schema.sql",
+    "sha256": "b5f028132689781211bb6a38d91196921b1bae2ef4630bf7acd23b1106de0d76"
+  },
+  {
+    "path": "supabase/migrations/0043_schema.sql",
+    "sha256": "b61feb6ef7b0a3939bbaefd4101b614aedd163fe0a52aa2474232e4e07f8568c"
+  },
+  {
+    "path": "supabase/migrations/0044_schema.sql",
+    "sha256": "78f3c260780119ae7d58dee9041f9dc860cc0d5d2f259e174c055f7ef8ea04be"
+  },
+  {
+    "path": "supabase/migrations/0045_schema.sql",
+    "sha256": "5250215a9aa9aaa4671721ff8e6a9bf751acb4c4b1dc5cf9e1a89b7b59f2d9c2"
+  },
+  {
+    "path": "supabase/migrations/0046_schema.sql",
+    "sha256": "d8eb7727ca8c307bbdef7bf3c736012309aa010de09ccace7252d79a519373e7"
+  },
+  {
+    "path": "supabase/migrations/0047_schema.sql",
+    "sha256": "0f00aa67af87237a7ba25f8a515b2660ea1d1e8ee607eb469d540a2d4dca31ac"
+  },
+  {
+    "path": "supabase/migrations/0048_schema.sql",
+    "sha256": "2c0c0b2f97f0765293cf28988a97ca5e747bc12717876962c55b9ff6924de451"
+  },
+  {
+    "path": "supabase/migrations/0049_schema.sql",
+    "sha256": "24d8d4960719871fea4c46783d53ed69e4705fd40829768407ab78ee1284b5e0"
+  },
+  {
+    "path": "supabase/migrations/0050_schema.sql",
+    "sha256": "f1ff832a7cd862b653d4c6f432956acbf3c634a7d1aebe45c064a08099c058a0"
+  },
+  {
+    "path": "supabase/migrations/0051_schema.sql",
+    "sha256": "b45d643a4d9024fe10a2e5cdd20c0da24df5d1d81d167a55ac7cb9f25a27d1c2"
+  },
+  {
+    "path": "supabase/migrations/0052_schema.sql",
+    "sha256": "a1073823370c24901c82dd392a735c69bf446013e99899e692d7b521e444f5fd"
+  },
+  {
+    "path": "supabase/migrations/0053_schema.sql",
+    "sha256": "be886371941c117baaf62df630173e219715e2dc59c85ffd88eed2ae4d69eef3"
+  },
+  {
+    "path": "supabase/migrations/0054_schema.sql",
+    "sha256": "e865769fd1c1f84a05312716bd6a343929cbe2ea74b67ac83868f81608d002eb"
+  },
+  {
+    "path": "supabase/migrations/0055_schema.sql",
+    "sha256": "fc11e866e21afc54b6631f69778af49711b9620d220c68d2de94208757d52d18"
+  },
+  {
+    "path": "tsconfig.json",
+    "sha256": "8f085c1d4841928370f6922fc9b8cabe3dfe84d266fc734a08d3e0dc3f92490d"
+  },
+  {
+    "path": "vite.config.ts",
+    "sha256": "bbaf99aca461074821d30d8fb96cc3ed36066caa534f66134a0f8220c37b5a62"
+  },
+  {
+    "path": "vitest.config.ts",
+    "sha256": "37616517eaee21e5e862d48e04038566a90386de850ca1089253f03735618ab8"
+  }
+]

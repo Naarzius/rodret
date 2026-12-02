@@ -1,0 +1,1 @@
+export function UppfoljningUnderlag() { return <section className="py-8"><h2 className="text-lg font-semibold">Indikatorunderlag</h2><p className="mt-2 text-muted-foreground">Inget underlag har lagts till.</p></section>; }
